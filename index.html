@@ -341,8 +341,9 @@ function updateProgress(){
   if (r===n && n>0 && store.get(`dd-party-${data.id}`)!=="1"){ store.set(`dd-party-${data.id}`,"1"); celebrate(n); }
 }
 let ticking=false;
+let holdRead=0;
 function checkRead(){
-  ticking=false; if(!data) return;
+  ticking=false; if(!data || Date.now()<holdRead) return;
   const line=innerHeight*0.92; let changed=false;
   document.querySelectorAll(".card[data-id]").forEach(c=>{
     const id=c.dataset.id; if(readSet.has(id)) return;
@@ -549,12 +550,20 @@ function render(){
 }
 function setTab(id,dir=0){
   if(!data.tabs.some(x=>x.id===id)) id="top";
-  const go=()=>{ tab=id; history.replaceState(null,"","#"+id); render(); scrollTo({top:0});
+  const go=()=>{ tab=id; history.replaceState(null,"","#"+id); render(); scrollTo({top:0}); resumeTab();
     const tb=document.querySelector(`.tab[data-tab="${id}"]`), rail=$("#tabs");
     if(tb){ const a=tb.getBoundingClientRect(), r=rail.getBoundingClientRect();
       if(a.left<r.left+8||a.right>r.right-8) rail.scrollLeft+= (a.left+a.width/2)-(r.left+r.width/2); }
     if(dir){ const m=$("#main"); m.classList.remove("out-l","out-r"); m.classList.add(dir>0?"in-l":"in-r"); setTimeout(()=>m.classList.remove("in-l","in-r"),300) } };
   if(dir && !matchMedia("(prefers-reduced-motion: reduce)").matches){ const m=$("#main"); m.classList.add(dir>0?"out-l":"out-r"); setTimeout(go,170) } else go();
+}
+/* Returning to a tab you've started: jump to the first card you haven't read yet */
+function resumeTab(){
+  const list=itemsFor(tab); if(!list.some(i=>readSet.has(i.id))) return;
+  const next=list.find(i=>!readSet.has(i.id)); if(!next) return;
+  const el=document.querySelector(`.card[data-id="${CSS.escape(next.id)}"]`); if(!el) return;
+  holdRead=Date.now()+600;
+  scrollTo({top:Math.max(0, el.getBoundingClientRect().top+scrollY-130)});
 }
 function step(delta){ const ord=tabOrder(), i=ord.indexOf(tab)+delta; if(i<0||i>=ord.length) return; setTab(ord[i], isRTL()?-delta:delta) }
 
