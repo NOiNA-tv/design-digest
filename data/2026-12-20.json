@@ -1,0 +1,3465 @@
+{
+ "id": "2026-12-20",
+ "range": {
+  "en": "Dec 12 – 19, 2026",
+  "he": "12–19 בדצמ׳ 2026"
+ },
+ "stats": {
+  "newsletters": 24,
+  "sources": 10,
+  "kept": 30
+ },
+ "intro": {
+  "en": "The Oscar shortlists set the week’s agenda: ‘Wildwood’ landed on four lists and Israeli animator Liron Topaz’s single-shot ‘Saba’ made the animated-short 15 – and is free to watch – while Powerhouse revealed a hand-drawn ‘Hamlet’ and ‘Ray Gunn’ reached Netflix to warm Israeli reviews. On the design side, regulators went after interaction patterns themselves (TikTok’s infinite scroll), Adobe gave artists an AI off switch, and from It’s Nice That’s year in review to Collect UI captions, ‘made by hand’ became something designers say out loud.",
+  "he": "רשימות האוסקר המקדימות קבעו את סדר היום: ״Wildwood״ נכנס לארבע רשימות, ו״סבא״ של האנימטור הישראלי לירון טופז, שצולם בשוט אחד, נכנס ל־15 של האנימציה הקצרה – ואפשר לראות אותו בחינם; Powerhouse חשפו ״המלט״ מצויר ביד, ו״ריי גאן״ הגיע לנטפליקס עם ביקורות חמות בארץ. בצד העיצובי, רגולטורים הלכו על דפוסי האינטראקציה עצמם (הגלילה האינסופית של טיקטוק), אדובי נתנה לאמנים מתג כיבוי ל־AI, ומסיכום השנה של It’s Nice That ועד הכיתובים ב־Collect UI, ״עבודת יד״ הפכה למשהו שמעצבים אומרים בקול."
+ },
+ "tabs": [
+  {
+   "id": "top",
+   "en": "Top",
+   "he": "הטופ"
+  },
+  {
+   "id": "watch",
+   "en": "Watch",
+   "he": "לצפייה"
+  },
+  {
+   "id": "animation",
+   "en": "Animation",
+   "he": "אנימציה"
+  },
+  {
+   "id": "design",
+   "en": "Design",
+   "he": "עיצוב"
+  },
+  {
+   "id": "motion",
+   "en": "Motion & UI",
+   "he": "מושן ו־UI"
+  },
+  {
+   "id": "ai",
+   "en": "AI & Craft",
+   "he": "AI ויצירה"
+  },
+  {
+   "id": "career",
+   "en": "Career",
+   "he": "קריירה"
+  },
+  {
+   "id": "israel",
+   "en": "Israel",
+   "he": "בארץ"
+  }
+ ],
+ "items": [
+  {
+   "id": "oscars-shortlists-wildwood",
+   "tab": "animation",
+   "kind": "news",
+   "top": 1,
+   "url": "https://www.cartoonbrew.com/awards/2027-oscars-shortlists-wildwood-animation-vfx-270638.html",
+   "image": "https://www.cartoonbrew.com/wp-content/uploads/2022/06/Oscars-2022-Logo-1280x600.jpg",
+   "gallery": [],
+   "mentions": [
+    {
+     "source": "Cartoon Brew",
+     "count": 1
+    },
+    {
+     "source": "Short of the Week",
+     "count": 1
+    },
+    {
+     "source": "Google Alerts",
+     "count": 1
+    }
+   ],
+   "title": {
+    "en": "Oscar shortlists are out: ‘Wildwood’ lands on four lists, and Hertzfeldt, Mantzaris and an Israeli short make the animated 15",
+    "he": "רשימות המועמדים המקדימות לאוסקר: ״Wildwood״ נכנס לארבע רשימות, והרצפלדט, מנצאריס וסרט ישראלי ב־15 של האנימציה הקצרה"
+   },
+   "why": {
+    "en": "The first big cut of the 99th Oscars – and animation shows up in more categories than last year.",
+    "he": "הסינון הגדול הראשון של טקס האוסקר ה־99 – והאנימציה מופיעה ביותר קטגוריות מבשנה שעברה."
+   },
+   "tldr": {
+    "en": [
+     "Laika’s stop-motion ‘Wildwood’ made four shortlists – VFX, cinematography (Caleb Deschanel), score (Dario Marianelli) and song (Colin Meloy).",
+     "‘Toy Story 5’ is in for score and for Taylor Swift and Jack Antonoff’s song; ‘Coyote vs. Acme’ for Steven Price’s score.",
+     "The animated-short 15 (from 99 qualifiers) include Don Hertzfeldt’s ‘Paper Trail’, Anna Mantzaris’ ‘Please’, Liron Topaz’s ‘Saba’ and two student films – while Disney, Warner Bros. and Paramount were shut out.",
+     "Nomination voting runs Jan 11–15, nominations land Jan 21 and the ceremony is March 14, 2027; Short of the Week calls the shorts’ FYC spending ‘concerning’."
+    ],
+    "he": [
+     "הסרט בסטופ־מושן של לייקה ״Wildwood״ נכנס לארבע רשימות – אפקטים, צילום (קיילב דשאנל), פסקול (דריו מריאנלי) ושיר (קולין מלוי).",
+     "״צעצוע של סיפור 5״ נכנס בפסקול ובשיר של טיילור סוויפט וג׳ק אנטונוף; ״Coyote vs. Acme״ בפסקול של סטיבן פרייס.",
+     "ב־15 של האנימציה הקצרה (מתוך 99 שהתמודדו) נמצאים ״Paper Trail״ של דון הרצפלדט, ״Please״ של אנה מנצאריס, ״סבא״ של לירון טופז ושני סרטי סטודנטים – ודיסני, וורנר ופרמאונט נשארו בחוץ.",
+     "ההצבעה למועמדויות ב־11–15 בינואר, המועמדים יוכרזו ב־21 בינואר והטקס ב־14 במרץ 2027; Short of the Week מכנה את הוצאות הקמפיינים בסרטים הקצרים ״מדאיגות״."
+    ]
+   },
+   "entities": [
+    {
+     "name": {
+      "en": "Wildwood",
+      "he": "Wildwood"
+     },
+     "role": {
+      "en": "Laika stop-motion feature, four shortlists",
+      "he": "סרט סטופ־מושן של לייקה, ארבע רשימות"
+     },
+     "watch": {
+      "url": "https://www.youtube.com/results?search_query=Wildwood+Laika+official+trailer",
+      "label": {
+       "en": "Find the trailer",
+       "he": "חיפוש הטריילר"
+      }
+     }
+    },
+    {
+     "name": {
+      "en": "Paper Trail",
+      "he": "Paper Trail"
+     },
+     "role": {
+      "en": "Don Hertzfeldt’s shortlisted short",
+      "he": "הסרט הקצר של דון הרצפלדט"
+     },
+     "q": "Don Hertzfeldt Paper Trail",
+     "watch": {
+      "url": "https://www.youtube.com/results?search_query=Don+Hertzfeldt+Paper+Trail",
+      "label": {
+       "en": "Find the trailer",
+       "he": "חיפוש הטריילר"
+      }
+     }
+    },
+    {
+     "name": {
+      "en": "Chris Robinson",
+      "he": "כריס רובינסון"
+     },
+     "role": {
+      "en": "Ottawa festival director; his own six Oscar picks (Animation Magazine)",
+      "he": "מנהל פסטיבל אוטווה; שש הבחירות שלו לאוסקר (Animation Magazine)"
+     },
+     "q": "Chris Robinson Oscar picks Animation Magazine 2026"
+    }
+   ]
+  },
+  {
+   "id": "saba-liron-topaz",
+   "tab": "israel",
+   "kind": "short film",
+   "top": 2,
+   "url": "https://www.cartoonbrew.com/shorts/liron-topaz-oscar-shortlisted-saba-now-online-270775.html",
+   "image": "https://www.cartoonbrew.com/wp-content/uploads/2026/12/Saba.jpg",
+   "gallery": [
+    "https://www.cartoonbrew.com/wp-content/uploads/2026/12/Saba-Design-1-scaled.jpg",
+    "https://www.cartoonbrew.com/wp-content/uploads/2026/12/Saba-Expressions-scaled.jpg",
+    "https://www.cartoonbrew.com/wp-content/uploads/2026/12/Saba-Maquette-scaled.jpg"
+   ],
+   "embed": {
+    "provider": "youtube",
+    "id": "pW5RUqODq44",
+    "label": {
+     "en": "Full film (free to Jan 10)",
+     "he": "הסרט המלא (חינם עד 10 בינואר)"
+    }
+   },
+   "mentions": [
+    {
+     "source": "Cartoon Brew",
+     "count": 1
+    }
+   ],
+   "title": {
+    "en": "Watch ‘Saba’: Israeli animator Liron Topaz’s Oscar-shortlisted short – 14,000 hand-drawn frames, not a single cut",
+    "he": "צפו ב״סבא״: הסרט הקצר של האנימטור הישראלי לירון טופז ברשימה המקדימה לאוסקר – 14,000 פריימים מצוירים בלי קאט אחד"
+   },
+   "why": {
+    "en": "An Israeli in the animated-short 15, and the whole film is free online until January 10.",
+    "he": "ישראלי ב־15 של האנימציה הקצרה, והסרט כולו זמין בחינם ברשת עד 10 בינואר."
+   },
+   "tldr": {
+    "en": [
+     "Tel Aviv-born DreamWorks veteran Liron Topaz (supervising animator on ‘The Bad Guys’) made the ten-minute short about his late grandfather; it’s his second shortlisting after ‘Bilby’.",
+     "In its world gravity pulls living things down and everything else up – a boy and his saba live in a house tied to the ground with ropes and anchors, until a storm hits.",
+     "About 14,000 frames in one continuous take, animated by an international team including James Baxter, Tim Watts and Sandro Cleuzo; the single shot is the story device, not a stunt.",
+     "Premiered at Tribeca 2026, won best animated short at Woodstock; produced by Lirit Rosenzweig Topaz and distributed by Miyu."
+    ],
+    "he": [
+     "לירון טופז, תל־אביבי ותיק דרימוורקס (אנימטור מפקח ב״החבר׳ה הרעים״), יצר את הסרט בן עשר הדקות על סבו המנוח; זו הפעם השנייה שהוא ברשימה המקדימה, אחרי ״בילבי״.",
+     "בעולם של הסרט הכבידה מושכת יצורים חיים למטה וכל השאר למעלה – ילד וסבא שלו גרים בבית שקשור לאדמה בחבלים ובעוגנים, עד שמגיעה סערה.",
+     "כ־14,000 פריימים בשוט רציף אחד, באנימציה של צוות בינלאומי שכולל את ג׳יימס בקסטר, טים ווטס וסנדרו קלוזו; השוט הבודד הוא כלי סיפורי, לא תעלול.",
+     "הבכורה בטרייבקה 2026, פרס סרט האנימציה הקצר בפסטיבל וודסטוק; הפקה: לירית רוזנצווייג טופז, הפצה: Miyu."
+    ]
+   },
+   "entities": [
+    {
+     "name": {
+      "en": "Liron Topaz",
+      "he": "לירון טופז"
+     },
+     "role": {
+      "en": "Director; DreamWorks supervising animator",
+      "he": "במאי; אנימטור מפקח בדרימוורקס"
+     },
+     "q": "Liron Topaz animator"
+    },
+    {
+     "name": {
+      "en": "Saba",
+      "he": "סבא"
+     },
+     "role": {
+      "en": "10-min hand-drawn short, Oscar shortlist",
+      "he": "סרט קצר מצויר באורך 10 דק׳, ברשימה המקדימה"
+     },
+     "img": "https://www.cartoonbrew.com/wp-content/uploads/2026/12/Saba.jpg",
+     "watch": {
+      "url": "https://www.youtube.com/watch?v=pW5RUqODq44",
+      "label": {
+       "en": "Watch the full film",
+       "he": "לצפייה בסרט המלא"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "hamlet-powerhouse-trailer",
+   "tab": "watch",
+   "kind": "trailer",
+   "top": 3,
+   "url": "https://www.cartoonbrew.com/feature-film/powerhouse-animation-hamlet-animated-feature-trailer-270829.html",
+   "image": "https://www.cartoonbrew.com/wp-content/uploads/2026/12/Hamlet.jpg",
+   "gallery": [
+    "https://www.cartoonbrew.com/wp-content/uploads/2026/12/Hamlet-Poster-scaled.jpg",
+    "https://www.cartoonbrew.com/wp-content/uploads/2026/12/Hamlet-2.jpg",
+    "https://www.cartoonbrew.com/wp-content/uploads/2026/12/Brad-Graeber.jpg"
+   ],
+   "embed": {
+    "provider": "youtube",
+    "id": "Cls-wB8-6rE",
+    "label": {
+     "en": "First trailer",
+     "he": "טריילר ראשון"
+    }
+   },
+   "mentions": [
+    {
+     "source": "Cartoon Brew",
+     "count": 1
+    }
+   ],
+   "title": {
+    "en": "The ‘Castlevania’ studio is making a hand-drawn ‘Hamlet’ – and the first trailer is haunting",
+    "he": "הסטודיו של ״קסטלווניה״ מכין ״המלט״ מצויר ביד – והטריילר הראשון רודף"
+   },
+   "why": {
+    "en": "Powerhouse Animation’s co-founder has been chasing this adaptation for about 30 years.",
+    "he": "המייסד־השותף של Powerhouse רודף אחרי העיבוד הזה כבר כ־30 שנה."
+   },
+   "tldr": {
+    "en": [
+     "Austin’s Powerhouse is developing the 2D feature fully in-house; CEO Brad Graeber co-directs with ‘Castlevania’ director Sam Deats, with Katie Silva on character design.",
+     "Graeber first animated a bit of the play as a high-school project on Super 8 – with a Great Dane sidekick – and storyboarded act one at Texas A&M.",
+     "The look mixes anime-influenced visuals with a Western theatrical take; no release date or cast yet, and fans are invited to vote on dream casts via mycast.io.",
+     "Powerhouse (‘Blood of Zeus’, ‘Masters of the Universe: Revelation’) is also adapting ‘Godslap’; its 129-person unit is unionised with The Animation Guild."
+    ],
+    "he": [
+     "Powerhouse מאוסטין מפתחת את סרט ה־2D כולו בבית; המנכ״ל בראד גרייבר מביים יחד עם סם דיטס, במאי ״קסטלווניה״, וקייטי סילבה בעיצוב הדמויות.",
+     "גרייבר הנפיש לראשונה קטע מהמחזה כפרויקט בתיכון, על Super 8 – עם כלב דני כשותף – ועשה סטוריבורד למערכה הראשונה בטקסס A&M.",
+     "הסגנון משלב השפעות אנימה עם גישה תיאטרלית מערבית; עדיין אין תאריך יציאה או ליהוק, והמעריצים מוזמנים להצביע על ליהוק חלומי ב־mycast.io.",
+     "ל־Powerhouse (״Blood of Zeus״, ״Masters of the Universe: Revelation״) יש גם עיבוד ל־״Godslap״ בעבודה; 129 העובדים שלה מאוגדים ב־Animation Guild."
+    ]
+   },
+   "entities": [
+    {
+     "name": {
+      "en": "Brad Graeber",
+      "he": "בראד גרייבר"
+     },
+     "role": {
+      "en": "Powerhouse co-founder and co-director",
+      "he": "מייסד־שותף של Powerhouse ובמאי־שותף"
+     },
+     "img": "https://www.cartoonbrew.com/wp-content/uploads/2026/12/Brad-Graeber.jpg"
+    },
+    {
+     "name": {
+      "en": "Hamlet",
+      "he": "המלט"
+     },
+     "role": {
+      "en": "Hand-drawn feature in development",
+      "he": "סרט מצויר בפיתוח"
+     },
+     "img": "https://www.cartoonbrew.com/wp-content/uploads/2026/12/Hamlet-Poster-scaled.jpg",
+     "watch": {
+      "url": "https://www.youtube.com/watch?v=Cls-wB8-6rE",
+      "label": {
+       "en": "Watch the trailer",
+       "he": "לצפייה בטריילר"
+      }
+     }
+    },
+    {
+     "name": {
+      "en": "Sam Deats",
+      "he": "סם דיטס"
+     },
+     "role": {
+      "en": "‘Castlevania’ director, co-directing",
+      "he": "במאי ״קסטלווניה״, במאי־שותף"
+     },
+     "q": "Sam Deats Castlevania director"
+    }
+   ]
+  },
+  {
+   "id": "ray-gunn-netflix-israel-reviews",
+   "tab": "watch",
+   "kind": "film criticism",
+   "top": 4,
+   "lang": "he",
+   "url": "https://13tv.co.il/item/entertainment/cinema/geeu8-905515356/",
+   "image": "https://media3.reshet.tv/image/upload/t_og_image_large/v1797201346/uploads/2026/905516343.jpg",
+   "gallery": [],
+   "embed": {
+    "provider": "youtube",
+    "id": "VL-xjzQFWsY",
+    "label": {
+     "en": "Official trailer (Netflix)",
+     "he": "טריילר רשמי (נטפליקס)"
+    }
+   },
+   "mentions": [
+    {
+     "source": "Google Alerts",
+     "count": 1
+    }
+   ],
+   "title": {
+    "en": "‘Ray Gunn’ lands on Netflix, and Israeli critics are won over: ‘finally an animated film that doesn’t talk down to you’",
+    "he": "״ריי גאן״ נחת בנטפליקס והביקורת בארץ מתאהבת: ״סוף־סוף סרט אנימציה שלא מזלזל בצופים״"
+   },
+   "why": {
+    "en": "Brad Bird’s 30-year passion project is now streaming – here’s what Channel 14, Reshet 13 and Haaretz made of it.",
+    "he": "פרויקט החלומות של בראד בירד, 30 שנה בעבודה, זמין עכשיו בסטרימינג – וזה מה שחשבו עליו בערוץ 14, ברשת 13 וב״הארץ״."
+   },
+   "tldr": {
+    "en": [
+     "After a limited theatrical run from Dec 4, the 119-minute retro-futurist noir hit Netflix on Dec 18, with Sam Rockwell as detective Ray Gunn and Scarlett Johansson as a scandal-prone star.",
+     "Channel 14 gave it 4.1/5, calling it a throwback that respects its audience; Haaretz framed it as animation for adults who want to feel like kids again.",
+     "Reshet 13 opened with Bird’s Letterboxd quote that animators aren’t taken seriously and aiming at adults is treated as a ‘radical step’.",
+     "Its sidebar of forgotten adult animation: Bakshi’s ‘Coonskin’ (1975), Laloux’s ‘Gandahar’ (1987), ‘Beavis and Butt-Head Do America’ and Adam Elliot’s ‘Memoir of a Snail’."
+    ],
+    "he": [
+     "אחרי הקרנה מוגבלת בבתי הקולנוע מ־4 בדצמבר, הנואר הרטרו־עתידני בן 119 הדקות עלה לנטפליקס ב־18 בדצמבר, עם סם רוקוול כבלש ריי גאן וסקרלט ג׳והנסון ככוכבת שערוריות.",
+     "ערוץ 14 נתן 4.1 מתוך 5 וכתב שזו מחווה לאנימציה של פעם שמכבדת את הקהל; ״הארץ״ תיאר אותו כסרט למבוגרים שרוצים להתרגש כמו ילדים.",
+     "רשת 13 פתחה בציטוט של בירד ל־Letterboxd: אנימטורים לא נלקחים ברצינות, ולכוון למבוגרים נחשב ״צעד רדיקלי״.",
+     "ובהמשך – סרטי אנימציה למבוגרים ששווה לגלות מחדש: ״Coonskin״ של באקשי (1975), ״גנדהאר״ של לאלו (1987), ״ביוויס ובאטהד עושים את אמריקה״ ו״זיכרונות של חילזון״ של אדם אליוט."
+    ]
+   },
+   "entities": [
+    {
+     "name": {
+      "en": "Ray Gunn",
+      "he": "ריי גאן"
+     },
+     "role": {
+      "en": "Brad Bird’s animated noir, on Netflix",
+      "he": "נואר מונפש של בראד בירד, בנטפליקס"
+     },
+     "watch": {
+      "url": "https://www.youtube.com/watch?v=VL-xjzQFWsY",
+      "label": {
+       "en": "Watch the trailer",
+       "he": "לצפייה בטריילר"
+      }
+     }
+    },
+    {
+     "name": {
+      "en": "Brad Bird",
+      "he": "בראד בירד"
+     },
+     "role": {
+      "en": "Director (‘The Iron Giant’, ‘The Incredibles’)",
+      "he": "במאי (״ענק הברזל״, ״משפחת סופר־על״)"
+     },
+     "q": "Brad Bird Ray Gunn interview Letterboxd"
+    }
+   ]
+  },
+  {
+   "id": "tiktok-addictive-design-fine",
+   "tab": "motion",
+   "kind": "news",
+   "top": 5,
+   "url": "https://www.cartoonbrew.com/law/tiktok-2-billion-fine-european-union-digital-services-act-270796.html",
+   "image": "https://www.cartoonbrew.com/wp-content/uploads/2026/12/Rise-of-Gru.jpg",
+   "gallery": [],
+   "mentions": [
+    {
+     "source": "Cartoon Brew",
+     "count": 1
+    }
+   ],
+   "title": {
+    "en": "Infinite scroll on trial: the EU fines TikTok a record €1.91 billion for addictive design",
+    "he": "הגלילה האינסופית על ספסל הנאשמים: האיחוד האירופי קנס את טיקטוק בשיא של 1.91 מיליארד אירו על עיצוב ממכר"
+   },
+   "why": {
+    "en": "A regulator just told a platform to switch off an interaction pattern – a first for UX at this scale.",
+    "he": "רגולטור הורה לפלטפורמה לכבות דפוס אינטראקציה – תקדים לעולם ה־UX בקנה מידה כזה."
+   },
+   "tldr": {
+    "en": [
+     "The European Commission’s €1.91bn (about $2.04bn) fine is the largest yet under the Digital Services Act, after an investigation opened in February 2024.",
+     "TikTok must disable addictive features including infinite scrolling, add more effective screen-time breaks and keep minors off at night; an action plan is due by May.",
+     "TikTok says it will appeal and calls the ruling political; EU users could see changes as early as next summer.",
+     "Cartoon Brew’s angle: TikTok powered hits like #GentleMinions, when 13–17s made up 30% of ‘Minions: The Rise of Gru’ audiences – up from 11%."
+    ],
+    "he": [
+     "הקנס של הנציבות האירופית – 1.91 מיליארד אירו (כ־2.04 מיליארד דולר) – הוא הגדול ביותר עד היום לפי חוק השירותים הדיגיטליים, אחרי חקירה שנפתחה בפברואר 2024.",
+     "טיקטוק נדרשת לבטל מנגנונים ממכרים כמו גלילה אינסופית, להוסיף הפסקות זמן מסך יעילות יותר ולמנוע גישה של קטינים בלילה; תוכנית פעולה עד מאי.",
+     "טיקטוק מודיעה שתערער וטוענת שההחלטה פוליטית; משתמשים באיחוד עשויים לראות שינויים כבר בקיץ הבא.",
+     "הזווית של Cartoon Brew: טיקטוק הזניקה תופעות כמו #GentleMinions, כשבני 13–17 היו 30% מקהל ״מיניונים: עלייתו של גרו״ – לעומת 11% בסרט הקודם."
+    ]
+   },
+   "entities": [
+    {
+     "name": {
+      "en": "Digital Services Act",
+      "he": "חוק השירותים הדיגיטליים (DSA)"
+     },
+     "role": {
+      "en": "EU law behind the fine",
+      "he": "החוק האירופי שמאחורי הקנס"
+     },
+     "q": "EU Digital Services Act TikTok fine infinite scroll"
+    },
+    {
+     "name": {
+      "en": "TikTok",
+      "he": "טיקטוק"
+     },
+     "role": {
+      "en": "Fined platform; plans to appeal",
+      "he": "הפלטפורמה שנקנסה; מתכננת ערעור"
+     },
+     "q": "TikTok EU fine addictive design"
+    }
+   ]
+  },
+  {
+   "id": "wolfs-dinner-trailer",
+   "tab": "watch",
+   "kind": "trailer",
+   "url": "https://www.cartoonbrew.com/tv/the-wolfs-dinner-trailer-270772.html",
+   "image": "https://www.cartoonbrew.com/wp-content/uploads/2026/12/The-Wolfs-Dinner.jpg",
+   "gallery": [],
+   "embed": {
+    "provider": "youtube",
+    "id": "rONIhU1oWaQ",
+    "label": {
+     "en": "Trailer",
+     "he": "טריילר"
+    }
+   },
+   "mentions": [
+    {
+     "source": "Cartoon Brew",
+     "count": 1
+    }
+   ],
+   "title": {
+    "en": "A lamb sets a trap for the Big Bad Wolf in the trailer for Joeri Christiaen’s ‘The Wolf’s Dinner’",
+    "he": "טלה טומן מלכודת לזאב הרע בטריילר של ״The Wolf’s Dinner״ של יורי כריסטיאן"
+   },
+   "why": {
+    "en": "A half-hour special that flips the fable – and gets a theatrical run in Europe.",
+    "he": "ספיישל של חצי שעה שהופך את המשל – ויוצא להקרנות בבתי קולנוע באירופה."
+   },
+   "tldr": {
+    "en": [
+     "Billie, a lamb sick of sheep being called cowards, sets out to catch the wolf next door – and finds the flock had him wrong too.",
+     "Joeri Christiaen wrote, directed and art directed; produced by Perrine Gauthier at La Cabane (France) with Belgium’s Thuristar.",
+     "Made mostly in Blender with 2D sequences in TVPaint; previously titled ‘A Lamb’s Stew’.",
+     "Backed by Canal+, VRT, RTBF and ZDF, with European cinema release through Miyu Distribution and Les Films du Préau."
+    ],
+    "he": [
+     "בילי, טלה שנמאס לה שקוראים לכבשים פחדניות, יוצאת לתפוס את הזאב השכן – ומגלה שגם העדר טעה לגביו.",
+     "יורי כריסטיאן כתב, ביים ועשה ארט־דיירקשן; הפקה של פרין גוטייה ב־La Cabane הצרפתית עם Thuristar הבלגית.",
+     "נעשה ברובו ב־Blender עם קטעי 2D ב־TVPaint; שמו הקודם היה ״A Lamb’s Stew״.",
+     "בתמיכת Canal+‏, VRT‏, RTBF ו־ZDF, עם הפצה לבתי קולנוע באירופה דרך Miyu ו־Les Films du Préau."
+    ]
+   },
+   "entities": [
+    {
+     "name": {
+      "en": "Joeri Christiaen",
+      "he": "יורי כריסטיאן"
+     },
+     "role": {
+      "en": "Writer-director",
+      "he": "תסריטאי ובמאי"
+     },
+     "q": "Joeri Christiaen animation"
+    },
+    {
+     "name": {
+      "en": "The Wolf’s Dinner",
+      "he": "The Wolf’s Dinner"
+     },
+     "role": {
+      "en": "Half-hour animated special",
+      "he": "ספיישל אנימציה של חצי שעה"
+     },
+     "img": "https://www.cartoonbrew.com/wp-content/uploads/2026/12/The-Wolfs-Dinner.jpg",
+     "watch": {
+      "url": "https://www.youtube.com/watch?v=rONIhU1oWaQ",
+      "label": {
+       "en": "Watch the trailer",
+       "he": "לצפייה בטריילר"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "gigi-cynthia-calvi-free",
+   "tab": "watch",
+   "kind": "short film",
+   "url": "https://www.cartoonbrew.com/cartoon-brew-pick/gigi-cynhtia-calvi-free-to-watch-270595.html",
+   "image": "https://www.cartoonbrew.com/wp-content/uploads/2026/12/Gigi.jpg",
+   "gallery": [],
+   "embed": {
+    "provider": "youtube",
+    "id": "ADlhuGT98wU",
+    "label": {
+     "en": "Watch the film",
+     "he": "לצפייה בסרט"
+    }
+   },
+   "mentions": [
+    {
+     "source": "Cartoon Brew",
+     "count": 1
+    }
+   ],
+   "title": {
+    "en": "‘Gigi’ retells a trans woman’s coming of age as a little-mermaid fairy tale – now free to watch",
+    "he": "״ג׳יג׳י״ מספר את התבגרותה של אישה טרנסית כאגדת בת־ים קטנה – עכשיו לצפייה חופשית"
+   },
+   "why": {
+    "en": "A César-nominated animated documentary that Cartoon Brew counts among its favourite recent shorts.",
+    "he": "דוקו מונפש שהיה מועמד לסזאר ונמנה אצל Cartoon Brew עם הסרטים הקצרים האהובים של השנים האחרונות."
+   },
+   "tldr": {
+    "en": [
+     "French director Cynthia Calvi animates her childhood friend Gigi recounting her youth with humour and candour, including painful moments.",
+     "Playful 2D with storybook character designs and aquatic imagery casts young Gigi as a little mermaid.",
+     "Produced by Luc Camilli at Xbo Films; César-nominated and winner of the shorts Grand Jury Prize at Animation Is Film 2025.",
+     "Streaming free on the Bang Bang – A Short of Shorts YouTube channel."
+    ],
+    "he": [
+     "הבמאית הצרפתייה סינתיה קלווי מנפישה את חברת ילדותה ג׳יג׳י שמספרת על נעוריה בהומור ובכנות, כולל רגעים כואבים.",
+     "אנימציית 2D שובבה עם עיצוב דמויות של ספר ילדים ודימויים ימיים, שהופכת את ג׳יג׳י הצעירה לבת־ים קטנה.",
+     "הפקה: לוק קמילי ב־Xbo Films; מועמד לסזאר וזוכה פרס חבר השופטים לסרט קצר בפסטיבל Animation Is Film‏ 2025.",
+     "זמין בחינם בערוץ היוטיוב Bang Bang – A Short of Shorts."
+    ]
+   },
+   "entities": [
+    {
+     "name": {
+      "en": "Cynthia Calvi",
+      "he": "סינתיה קלווי"
+     },
+     "role": {
+      "en": "Director",
+      "he": "במאית"
+     },
+     "q": "Cynthia Calvi Gigi animated short"
+    },
+    {
+     "name": {
+      "en": "Gigi",
+      "he": "ג׳יג׳י"
+     },
+     "role": {
+      "en": "2D animated documentary short",
+      "he": "סרט דוקו מונפש קצר"
+     },
+     "img": "https://www.cartoonbrew.com/wp-content/uploads/2026/12/Gigi.jpg",
+     "watch": {
+      "url": "https://www.youtube.com/watch?v=ADlhuGT98wU",
+      "label": {
+       "en": "Watch the film",
+       "he": "לצפייה בסרט"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "cartoon-movie-2027-lineup",
+   "tab": "animation",
+   "kind": "industry",
+   "url": "https://www.cartoonbrew.com/events/cartoon-movie-2027-lineup-werner-herzog-270572.html",
+   "image": "https://www.cartoonbrew.com/wp-content/uploads/2026/12/Cartoon-Movie-2027-Lead.jpg",
+   "gallery": [
+    "https://www.cartoonbrew.com/wp-content/uploads/2026/12/Cartoon-Movie-2027-Countries.jpg",
+    "https://www.cartoonbrew.com/wp-content/uploads/2026/12/Cartoon-Movie-Demo.jpg"
+   ],
+   "mentions": [
+    {
+     "source": "Cartoon Brew",
+     "count": 1
+    }
+   ],
+   "title": {
+    "en": "Werner Herzog, Orwell’s ‘1984’ and ‘The Clan of the Cave Bear’ headline Europe’s animated-feature pitch market",
+    "he": "ורנר הרצוג, ״1984״ של אורוול ו״שבט דוב המערות״ בראש שוק הפיצ׳ים של האנימציה האירופית"
+   },
+   "why": {
+    "en": "Cartoon Movie’s 54 projects are a forecast of which European animated features reach screens in a few years.",
+    "he": "54 הפרויקטים של Cartoon Movie הם תחזית לסרטי האנימציה האירופיים שיגיעו למסכים בעוד כמה שנים."
+   },
+   "tldr": {
+    "en": [
+     "54 features from 17 countries were picked from 106 submissions – submissions fell nearly 30% from last year’s record 150; the forum runs March 2–4, 2027 in Bordeaux.",
+     "Highlights: Herzog and Céline Desrumaux’s ‘The Twilight World’, Xavier Coste’s ‘1984’, Liane Cho Han’s ‘The Clan of the Cave Bear’, plus ‘Orphan Gods’ and ‘Villanueva’.",
+     "France leads with 21 projects; 67% are international co-productions, up from 58%.",
+     "59% target kids and family and 37% young adults and adults; 54% have a female lead."
+    ],
+    "he": [
+     "54 סרטים מ־17 מדינות נבחרו מתוך 106 הגשות – ירידה של כמעט 30% לעומת השיא של 150 בשנה שעברה; הפורום ייערך ב־2–4 במרץ 2027 בבורדו.",
+     "בולטים: ״The Twilight World״ של הרצוג וסלין דרומו, ״1984״ של קסבייה קוסט, ״שבט דוב המערות״ של ליאן צ׳ו האן, וגם ״Orphan Gods״ ו״Villanueva״.",
+     "צרפת מובילה עם 21 פרויקטים; 67% הם הפקות משותפות בינלאומיות, לעומת 58%.",
+     "59% מכוונים לילדים ומשפחות ו־37% לצעירים ומבוגרים; ב־54% הדמות הראשית היא אישה."
+    ]
+   },
+   "entities": [
+    {
+     "name": {
+      "en": "Werner Herzog",
+      "he": "ורנר הרצוג"
+     },
+     "role": {
+      "en": "Co-creator of ‘The Twilight World’",
+      "he": "שותף ליצירת ״The Twilight World״"
+     },
+     "q": "Werner Herzog The Twilight World animated"
+    },
+    {
+     "name": {
+      "en": "Cartoon Movie",
+      "he": "Cartoon Movie"
+     },
+     "role": {
+      "en": "Pitch forum, Bordeaux, March 2–4, 2027",
+      "he": "פורום פיצ׳ים, בורדו, 2–4 במרץ 2027"
+     },
+     "q": "Cartoon Movie 2027 Bordeaux"
+    }
+   ]
+  },
+  {
+   "id": "hoppers-peta-beaver-science",
+   "tab": "animation",
+   "kind": "behind the scenes",
+   "url": "https://www.cartoonbrew.com/awards/pixar-peta-award-hoppers-science-animation-craft-270782.html",
+   "image": "https://www.cartoonbrew.com/wp-content/uploads/2026/03/Hoppers.jpg",
+   "gallery": [
+    "https://www.cartoonbrew.com/wp-content/uploads/2026/12/Hoppers.jpg",
+    "https://www.cartoonbrew.com/wp-content/uploads/2026/12/Hoppers-1-scaled.jpg"
+   ],
+   "mentions": [
+    {
+     "source": "Cartoon Brew",
+     "count": 1
+    },
+    {
+     "source": "Google Alerts",
+     "count": 1
+    }
+   ],
+   "title": {
+    "en": "Pixar is PETA’s Company of the Year – and ‘Hoppers’ got its beavers right, down to the dam science",
+    "he": "פיקסאר נבחרה לחברת השנה של PETA – ו״הופרס״ דייק בבונים, עד רמת המדע של הסכרים"
+   },
+   "why": {
+    "en": "A beaver scientist and Daniel Chong explain how the film balanced real ecology with cartoon exaggeration.",
+    "he": "חוקרת בונים ודניאל צ׳ונג מסבירים איך הסרט איזן בין אקולוגיה אמיתית להגזמה מצוירת."
+   },
+   "tldr": {
+    "en": [
+     "PETA cited ‘Hoppers’, ‘Toy Story 5’ and the Mother’s Day short ‘Mother’s Nature’ (The Hollywood Reporter broke the award).",
+     "Consultant Dr. Emily Fairfax: 100–400 million beavers once built about a billion dams in North America; beaver sites can jump from 10–15 animal species to about 80.",
+     "Chong gave the animals two designs – naturalistic from a human view, more cartoony once Mabel is in the robot beaver – citing Takahata’s ‘Pom Poko’.",
+     "The team favoured punchy, pose-to-pose acting inspired by Aardman and early Pixar over smooth modern CG motion."
+    ],
+    "he": [
+     "PETA ציינה את ״הופרס״, ״צעצוע של סיפור 5״ והסרט הקצר ליום האם ״Mother’s Nature״ (את הפרס חשף ה־Hollywood Reporter).",
+     "היועצת ד״ר אמילי פיירפקס: 100–400 מיליון בונים בנו פעם כמיליארד סכרים בצפון אמריקה; באתרים עם בונים מספר המינים יכול לקפוץ מ־10–15 לכ־80.",
+     "צ׳ונג נתן לחיות שני עיצובים – נטורליסטי מנקודת מבט אנושית וקריקטורי יותר כשמייבל בתוך הבונה הרובוטי – בהשראת ״פום פוקו״ של טקהטה.",
+     "הצוות העדיף משחק חד בשיטת pose-to-pose בהשראת ארדמן ופיקסאר המוקדמת, על פני תנועת CG חלקה ועכשווית."
+    ]
+   },
+   "entities": [
+    {
+     "name": {
+      "en": "Daniel Chong",
+      "he": "דניאל צ׳ונג"
+     },
+     "role": {
+      "en": "Director of ‘Hoppers’",
+      "he": "במאי ״הופרס״"
+     },
+     "q": "Daniel Chong Hoppers"
+    },
+    {
+     "name": {
+      "en": "Dr. Emily Fairfax",
+      "he": "ד״ר אמילי פיירפקס"
+     },
+     "role": {
+      "en": "River scientist and beaver consultant",
+      "he": "חוקרת נהרות ויועצת בונים"
+     },
+     "q": "Emily Fairfax beaver scientist Hoppers"
+    },
+    {
+     "name": {
+      "en": "Hoppers",
+      "he": "הופרס"
+     },
+     "role": {
+      "en": "Pixar feature",
+      "he": "סרט של פיקסאר"
+     },
+     "img": "https://www.cartoonbrew.com/wp-content/uploads/2026/03/Hoppers.jpg",
+     "watch": {
+      "url": "https://www.youtube.com/results?search_query=Hoppers+Pixar+official+trailer",
+      "label": {
+       "en": "Find the trailer",
+       "he": "חיפוש הטריילר"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "diane-obomsawin-profile",
+   "tab": "animation",
+   "kind": "studio profile",
+   "url": "https://www.cartoonbrew.com/animators/diane-obomsawin-profile-270587.html",
+   "image": "https://www.cartoonbrew.com/wp-content/uploads/2026/12/I-Like-Girls.jpg",
+   "gallery": [
+    "https://www.cartoonbrew.com/wp-content/uploads/2026/12/Diane-Obomsawin.jpg"
+   ],
+   "mentions": [
+    {
+     "source": "Cartoon Brew",
+     "count": 1
+    }
+   ],
+   "title": {
+    "en": "A little is enough: the funny, heartbreaking animated worlds of Diane Obomsawin",
+    "he": "קצת זה מספיק: העולמות המונפשים, המצחיקים ושוברי הלב של דיאן אובומסווין"
+   },
+   "why": {
+    "en": "Chris Robinson on the cartoonist who started animating at 39 and made autobiography look effortless.",
+    "he": "כריס רובינסון על הקומיקסאית שהתחילה להנפיש בגיל 39 והפכה אוטוביוגרפיה למשהו שנראה בלי מאמץ."
+   },
+   "tldr": {
+    "en": [
+     "The Abenaki, queer Canadian cartoonist came to animation through comics, auditing classes at Concordia at around 39.",
+     "Her signature: thin, elongated figures with minimal faces, flat bright colours and collage backgrounds.",
+     "Films range from ‘Here and There’ (2006) and ‘Kaspar’ (2012, after Herzog) to ‘I Like Girls’ (2016) and 2026’s suspenseful ‘I Don’t Love You Anymore’.",
+     "Several began as comics; she cites Copi, Tati, Oulipo and Dada and was featured at Animateka 2026."
+    ],
+    "he": [
+     "הקומיקסאית הקנדית, אבנאקית וקווירית, הגיעה לאנימציה דרך קומיקס, כששמעה שיעורים בקונקורדיה בסביבות גיל 39.",
+     "החתימה שלה: דמויות דקות ומוארכות עם פנים מינימליים, צבעים שטוחים ובוהקים ורקעי קולאז׳.",
+     "הסרטים נעים בין ״Here and There״ (2006) ו״קספר״ (2012, בעקבות הרצוג) ל״I Like Girls״ (2016) ול״I Don’t Love You Anymore״ המותח מ־2026.",
+     "כמה מהם התחילו כקומיקס; היא מזכירה את קופי, טאטי, אוליפו ודאדא, והייתה אמנית נבחרת בפסטיבל Animateka‏ 2026."
+    ]
+   },
+   "entities": [
+    {
+     "name": {
+      "en": "Diane Obomsawin",
+      "he": "דיאן אובומסווין"
+     },
+     "role": {
+      "en": "Filmmaker and cartoonist",
+      "he": "יוצרת קולנוע וקומיקסאית"
+     },
+     "img": "https://www.cartoonbrew.com/wp-content/uploads/2026/12/Diane-Obomsawin.jpg"
+    },
+    {
+     "name": {
+      "en": "I Like Girls",
+      "he": "I Like Girls"
+     },
+     "role": {
+      "en": "2016 short, also a graphic novel",
+      "he": "סרט קצר מ־2016, גם רומן גרפי"
+     },
+     "img": "https://www.cartoonbrew.com/wp-content/uploads/2026/12/I-Like-Girls.jpg",
+     "watch": {
+      "url": "https://www.youtube.com/results?search_query=Diane+Obomsawin+I+Like+Girls+NFB",
+      "label": {
+       "en": "Find the trailer",
+       "he": "חיפוש הטריילר"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "living-the-dream-george-gendi",
+   "tab": "animation",
+   "kind": "interview",
+   "url": "https://www.cartoonbrew.com/series/george-gendi-netflix-living-the-dream-270770.html",
+   "image": "https://www.cartoonbrew.com/wp-content/uploads/2026/12/Living-the-Dream.jpg",
+   "gallery": [
+    "https://www.cartoonbrew.com/wp-content/uploads/2026/12/Living-the-Dream-1-scaled.jpg",
+    "https://www.cartoonbrew.com/wp-content/uploads/2026/12/Living-the-Dream-2-scaled.jpg",
+    "https://www.cartoonbrew.com/wp-content/uploads/2026/12/Living-the-Dream-3-scaled.jpg"
+   ],
+   "embed": {
+    "provider": "youtube",
+    "id": "kufMgxRyA9k",
+    "label": {
+     "en": "Video",
+     "he": "וידאו"
+    }
+   },
+   "mentions": [
+    {
+     "source": "Cartoon Brew",
+     "count": 1
+    }
+   ],
+   "title": {
+    "en": "What if Apple & Onion were broke twentysomethings in London? George Gendi’s Netflix comedy ‘Living the Dream’",
+    "he": "מה אם תפוח ובצל היו בני עשרים ומשהו מרוששים בלונדון? ״Living the Dream״, הקומדיה של ג׳ורג׳ ג׳נדי בנטפליקס"
+   },
+   "why": {
+    "en": "How a cancelled kids’ show turned into an improvised adult comedy.",
+    "he": "איך סדרת ילדים שבוטלה הפכה לקומדיה מאולתרת למבוגרים."
+   },
+   "tldr": {
+    "en": [
+     "When Cartoon Network passed on a third ‘Apple & Onion’ season, Gendi drew the leads as human roommates, Des and Ray, in post-pandemic London.",
+     "They run social media for an eco food brand, date online and never have enough money; developed at Hanna-Barbera Studios Europe.",
+     "Gendi voices scripts himself in a booth, keeps takes he likes rather than re-recording, and editor Steve Hughes trims what doesn’t land before the animatic locks.",
+     "Season two is in development but not yet greenlit."
+    ],
+    "he": [
+     "כש־Cartoon Network ויתרה על עונה שלישית של ״תפוח ובצל״, ג׳נדי צייר את הגיבורים כשותפים לדירה אנושיים, דז וריי, בלונדון של אחרי הקורונה.",
+     "הם מנהלים רשתות חברתיות למותג אוכל ירוק, מחפשים אהבה באפליקציות ואף פעם אין להם מספיק כסף; פותח ב־Hanna-Barbera Studios Europe.",
+     "ג׳נדי מקליט בעצמו את התסריטים, שומר טייקים שהוא אוהב במקום להקליט מחדש, והעורך סטיב יוז חותך את מה שלא עובד לפני שהאנימטיק ננעל.",
+     "עונה שנייה בפיתוח, אבל עדיין לא אושרה."
+    ]
+   },
+   "entities": [
+    {
+     "name": {
+      "en": "George Gendi",
+      "he": "ג׳ורג׳ ג׳נדי"
+     },
+     "role": {
+      "en": "Creator (‘Apple & Onion’)",
+      "he": "יוצר (״תפוח ובצל״)"
+     },
+     "q": "George Gendi Living the Dream Netflix"
+    },
+    {
+     "name": {
+      "en": "Living the Dream",
+      "he": "Living the Dream"
+     },
+     "role": {
+      "en": "Netflix adult animated comedy",
+      "he": "קומדיית אנימציה למבוגרים בנטפליקס"
+     },
+     "img": "https://www.cartoonbrew.com/wp-content/uploads/2026/12/Living-the-Dream.jpg",
+     "watch": {
+      "url": "https://www.youtube.com/results?search_query=Living+the+Dream+Netflix+George+Gendi+trailer",
+      "label": {
+       "en": "Find the trailer",
+       "he": "חיפוש הטריילר"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "sundance-2027-animated-shorts",
+   "tab": "animation",
+   "kind": "news",
+   "url": "https://www.cartoonbrew.com/festivals/sundance-2027-animated-shorts-lineup-270600.html",
+   "image": "https://www.cartoonbrew.com/wp-content/uploads/2026/12/Sundance-2027.jpg",
+   "gallery": [],
+   "embed": {
+    "provider": "youtube",
+    "id": "XN5Vq4FlqEM",
+    "label": {
+     "en": "Watch ‘Andrew Ganvickton’",
+     "he": "לצפייה ב״Andrew Ganvickton״"
+    }
+   },
+   "mentions": [
+    {
+     "source": "Cartoon Brew",
+     "count": 1
+    },
+    {
+     "source": "Short of the Week",
+     "count": 1
+    }
+   ],
+   "title": {
+    "en": "Sundance’s first Boulder edition picks 10 animated shorts, from Anna Mantzaris to the ‘Don’t Hug Me I’m Scared’ creator",
+    "he": "המהדורה הראשונה של סאנדנס בבולדר בחרה 10 סרטי אנימציה קצרים, מאנה מנצאריס ועד יוצר ״Don’t Hug Me I’m Scared״"
+   },
+   "why": {
+    "en": "A shortlist of names to watch in 2027 – and one of them you can see right now.",
+    "he": "רשימת שמות לעקוב אחריהם ב־2027 – ואחד מהם אפשר לראות כבר עכשיו."
+   },
+   "tldr": {
+    "en": [
+     "The festival runs Jan 21–31 in Boulder, Colorado; four of the shorts also stream online.",
+     "Includes Mantzaris’ stop-motion ‘Please’, Joseph Pelling’s ‘Andrew Ganvickton’ (already on YouTube) and ‘Boondocks’ writer Carl Jones’ ‘Intellectual Power’.",
+     "Kijek and Adamski’s ‘States’, about a woman who leaves communist Poland to support her family from the US, is the section’s only world premiere.",
+     "Short of the Week counts several alumni in the lineup and has a Shortverse collection of all 65 Sundance shorts."
+    ],
+    "he": [
+     "הפסטיבל ייערך ב־21–31 בינואר בבולדר, קולורדו; ארבעה מהסרטים יוקרנו גם ברשת.",
+     "בין היתר: ״Please״ בסטופ־מושן של מנצאריס, ״Andrew Ganvickton״ של ג׳וזף פלינג (כבר ביוטיוב) ו״Intellectual Power״ של קרל ג׳ונס, תסריטאי ״The Boondocks״.",
+     "״States״ של קייק ואדמסקי, על אישה שעוזבת את פולין הקומוניסטית כדי לפרנס את משפחתה מארה״ב, הוא בכורת העולם היחידה במסגרת.",
+     "Short of the Week מונה כמה בוגרים שלו בליינאפ ובנה אוסף ב־Shortverse של כל 65 הסרטים הקצרים בסאנדנס."
+    ]
+   },
+   "entities": [
+    {
+     "name": {
+      "en": "Joseph Pelling",
+      "he": "ג׳וזף פלינג"
+     },
+     "role": {
+      "en": "‘Andrew Ganvickton’",
+      "he": "״Andrew Ganvickton״"
+     },
+     "watch": {
+      "url": "https://www.youtube.com/watch?v=XN5Vq4FlqEM",
+      "label": {
+       "en": "Watch the short",
+       "he": "לצפייה בסרט"
+      }
+     }
+    },
+    {
+     "name": {
+      "en": "Anna Mantzaris",
+      "he": "אנה מנצאריס"
+     },
+     "role": {
+      "en": "Swedish stop-motion director of ‘Please’",
+      "he": "במאית סטופ־מושן שוודית, ״Please״"
+     },
+     "q": "Anna Mantzaris Please stop motion"
+    },
+    {
+     "name": {
+      "en": "Katarzyna Kijek & Przemysław Adamski",
+      "he": "קטז׳ינה קייק ופשמיסלב אדמסקי"
+     },
+     "role": {
+      "en": "‘States’, world premiere",
+      "he": "״States״, בכורת עולם"
+     },
+     "q": "Kijek Adamski States animated short"
+    }
+   ]
+  },
+  {
+   "id": "roty-graphic-design-branding",
+   "tab": "design",
+   "kind": "trend",
+   "url": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-graphic-design-141226",
+   "image": "https://m.itsnicethat.com/original_images/meta_images-02.png?class=w1440",
+   "gallery": [
+    "https://m.itsnicethat.com/original_images/meta_images-05.png?class=w1440"
+   ],
+   "mentions": [
+    {
+     "source": "It's Nice That",
+     "count": 1
+    }
+   ],
+   "title": {
+    "en": "What designers actually read in 2026: It’s Nice That’s most-read graphic design and branding stories",
+    "he": "מה מעצבים באמת קראו ב־2026: הכתבות הנקראות ביותר של It’s Nice That בעיצוב גרפי ובמיתוג"
+   },
+   "why": {
+    "en": "Reader-voted lists that double as a map of the year – lettering was the big winner.",
+    "he": "רשימות לפי בחירת הקוראים שהן גם מפה של השנה – והמנצחת הגדולה היא הכתיבה ביד."
+   },
+   "tldr": {
+    "en": [
+     "It’s Nice That calls 2026 a strong year for lettering, ‘especially in Hollywood’: film titles, title sequences and football typefaces topped the graphic design list.",
+     "Top picks include David Rudnick’s Arsenal blackletter, Gail Bichler’s NYT Magazine redesign, Teddy Blanks’ ‘Chips’ titles and Daniel Reeve’s Lord of the Rings lettering.",
+     "Branding was led by Porto Rocha’s Tinder rebrand, KFC’s ‘Bucketverse’, Rapha’s six bespoke typefaces by Six Frost and Apple Music’s sonic identity.",
+     "Also loved: Taschen’s ‘The Elements of Brand Design’ and Elizabeth Goodspeed on branding NYC’s new municipal grocery stores."
+    ],
+    "he": [
+     "It’s Nice That מגדירים את 2026 כשנה חזקה לכתיבה ביד, ״במיוחד בהוליווד״: כותרות סרטים, פתיחי סדרות ופונטים של כדורגל הובילו את רשימת העיצוב הגרפי.",
+     "בראש הרשימה: הבלקלטר של דייוויד רודניק לארסנל, העיצוב מחדש של גייל ביכלר ל־NYT Magazine, הכותרות של טדי בלנקס ל״Chips״ והקליגרפיה של דניאל ריב לשר הטבעות.",
+     "במיתוג הובילו המיתוג מחדש של Porto Rocha לטינדר, ה״Bucketverse״ של KFC, ששת הפונטים של Six Frost ל־Rapha והזהות הקולית של Apple Music.",
+     "ועוד: ״The Elements of Brand Design״ של טאשן, ואליזבת גודספיד על מיתוג המכולות העירוניות החדשות של ניו יורק."
+    ]
+   },
+   "entities": [
+    {
+     "name": {
+      "en": "David Rudnick",
+      "he": "דייוויד רודניק"
+     },
+     "role": {
+      "en": "Arsenal blackletter typeface",
+      "he": "פונט הבלקלטר של ארסנל"
+     },
+     "q": "David Rudnick Arsenal typeface"
+    },
+    {
+     "name": {
+      "en": "Porto Rocha",
+      "he": "Porto Rocha"
+     },
+     "role": {
+      "en": "Tinder’s first rebrand in nearly a decade",
+      "he": "המיתוג המחודש הראשון של טינדר מזה כעשור"
+     },
+     "q": "Porto Rocha Tinder rebrand"
+    }
+   ]
+  },
+  {
+   "id": "roty-illustration-moving-image",
+   "tab": "design",
+   "kind": "illustration",
+   "url": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-illustration-141226",
+   "image": "https://m.itsnicethat.com/original_images/meta_images-04.png?class=w1440",
+   "gallery": [
+    "https://m.itsnicethat.com/original_images/meta_images-03.png?class=w1440"
+   ],
+   "mentions": [
+    {
+     "source": "It's Nice That",
+     "count": 1
+    }
+   ],
+   "title": {
+    "en": "Hand-drawn won the year: It’s Nice That’s top illustration and moving-image stories of 2026",
+    "he": "המצויר ביד ניצח את השנה: כתבות האיור והתמונה הנעה המובילות של It’s Nice That ב־2026"
+   },
+   "why": {
+    "en": "Pokémon at 30, anti-AI disclaimer animations and a lot of analogue – the readers’ verdict.",
+    "he": "פוקימון בן 30, אנימציות הצהרה נגד AI והרבה אנלוגי – פסק הדין של הקוראים."
+   },
+   "tldr": {
+    "en": [
+     "Illustration summary: ‘the hand-drawn and the everyday ruled’ – led by Pokémon’s 30th anniversary, Mona Chalabi’s book on wealth inequality and Christine Tyler Hill’s ‘The Cloud Report’.",
+     "Ori Peer’s anti-AI disclaimer animations made the illustration top ten.",
+     "Moving image was ‘cinematic, analogue and video game-inspired’: ‘Heated Rivalry’ cinematography, Olivia Rodrigo’s ‘The Cure’ video and Will Anderson and Ainslie Henderson’s ‘Small Prophets’ work.",
+     "Also on the list: Nik Arthur’s animations for A24 and J. Cole and an interview with a ‘Simpsons’ artist."
+    ],
+    "he": [
+     "סיכום האיור: ״המצויר ביד והיומיומי שלטו״ – בהובלת 30 שנה לפוקימון, הספר של מונה חלבי על אי־שוויון כלכלי ו״The Cloud Report״ של כריסטין טיילר היל.",
+     "אנימציות ההצהרה נגד AI של אורי פאר נכנסו לעשירייה של האיור.",
+     "התמונה הנעה הייתה ״קולנועית, אנלוגית ובהשראת משחקי וידאו״: הצילום של ״Heated Rivalry״, הקליפ ״The Cure״ של אוליביה רודריגו והעבודה של וויל אנדרסון ואיינסלי הנדרסון ל״Small Prophets״.",
+     "עוד ברשימה: האנימציות של ניק ארתור ל־A24 ולג׳יי קול וראיון עם אמן של ״משפחת סימפסון״."
+    ]
+   },
+   "entities": [
+    {
+     "name": {
+      "en": "Ori Peer",
+      "he": "אורי פאר"
+     },
+     "role": {
+      "en": "Anti-AI disclaimer animations",
+      "he": "אנימציות הצהרה נגד AI"
+     },
+     "q": "Ori Peer anti-AI disclaimer animation"
+    },
+    {
+     "name": {
+      "en": "Mona Chalabi",
+      "he": "מונה חלבי"
+     },
+     "role": {
+      "en": "Illustrated book on wealth inequality",
+      "he": "ספר מאויר על אי־שוויון כלכלי"
+     },
+     "q": "Mona Chalabi illustrated book wealth"
+    }
+   ]
+  },
+  {
+   "id": "piet-zwart-designer-friday",
+   "tab": "design",
+   "kind": "design history",
+   "url": "https://designreviewed.com/designer/piet-zwart/",
+   "image": "https://designreviewed.com/wp-content/uploads/2024/09/Piet_Zwart-NL-HaNA_2.24.01.03-917-1515-crop.webp",
+   "gallery": [],
+   "mentions": [
+    {
+     "source": "Design Reviewed",
+     "count": 1
+    }
+   ],
+   "title": {
+    "en": "Piet Zwart, the ‘typotect’ who made cable catalogues look like the avant-garde",
+    "he": "פיט זוורט, ה״טיפוטקט״ שהפך קטלוגים של כבלים לאוונגרד"
+   },
+   "why": {
+    "en": "This week’s Designer Friday: the Dutch modernist whose diagonals still feel new.",
+    "he": "ה־Designer Friday של השבוע: המודרניסט ההולנדי שהאלכסונים שלו עדיין מרגישים חדשים."
+   },
+   "tldr": {
+    "en": [
+     "Zwart (1885–1977) worked as a graphic designer, typographer and photographer, influenced by Russian Constructivism and De Stijl.",
+     "From 1923 he designed advertising for cable maker NKF and later for the Dutch Post Office (PTT).",
+     "His toolkit: diagonal compositions, asymmetric layouts, clashing type sizes and photomontage – also seen in his early-1930s ‘Film’ book series.",
+     "His 80-page NKF catalogue (1927–28) was republished in 2024 by Letterform Archive."
+    ],
+    "he": [
+     "זוורט (1885–1977) עבד כמעצב גרפי, טיפוגרף וצלם, בהשפעת הקונסטרוקטיביזם הרוסי ודה סטייל.",
+     "מ־1923 עיצב פרסומות ליצרנית הכבלים NKF ובהמשך לדואר ההולנדי (PTT).",
+     "ארגז הכלים שלו: קומפוזיציות אלכסוניות, עימוד א־סימטרי, גדלי אותיות מתנגשים ופוטומונטאז׳ – גם בסדרת ספרי ״Film״ שעיצב בתחילת שנות ה־30.",
+     "קטלוג ה־NKF שלו, 80 עמודים (1927–28), יצא מחדש ב־2024 ב־Letterform Archive."
+    ]
+   },
+   "entities": [
+    {
+     "name": {
+      "en": "Piet Zwart",
+      "he": "פיט זוורט"
+     },
+     "role": {
+      "en": "Dutch designer, 1885–1977",
+      "he": "מעצב הולנדי, 1885–1977"
+     },
+     "img": "https://designreviewed.com/wp-content/uploads/2024/09/Piet_Zwart-NL-HaNA_2.24.01.03-917-1515-crop.webp"
+    },
+    {
+     "name": {
+      "en": "NKF catalogue",
+      "he": "קטלוג NKF"
+     },
+     "role": {
+      "en": "1927–28 cable catalogue, Letterform Archive reissue",
+      "he": "קטלוג כבלים 1927–28, מהדורה של Letterform Archive"
+     },
+     "q": "Piet Zwart NKF catalogue Letterform Archive"
+    }
+   ]
+  },
+  {
+   "id": "volvox-astral-twin-offf",
+   "tab": "motion",
+   "kind": "behind the scenes",
+   "url": "https://motionographer.com/2026/12/16/what-the-screen-remembers-volvox-labs-at-offf-barcelona-2026/",
+   "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/volvox-labs-astral-twin-offf-barcelona-2026.webp?fit=1200%2C900&quality=80&ssl=1",
+   "gallery": [
+    "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/volvox-labs-the-beach-mercer-labs-01.jpg?resize=850%2C478&quality=89&ssl=1",
+    "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/volvox-labs-kuka-milling.jpg?resize=680%2C720&quality=89&ssl=1"
+   ],
+   "mentions": [
+    {
+     "source": "Motionographer",
+     "count": 1
+    }
+   ],
+   "title": {
+    "en": "What the screen remembers: Volvox Labs set four robot arms drawing on an LED column at OFFF",
+    "he": "מה שהמסך זוכר: Volvox Labs הציבו ארבע זרועות רובוטיות שמציירות על עמוד לדים ב־OFFF"
+   },
+   "why": {
+    "en": "A clear look at how a motion studio turns machine movement into real-time graphics.",
+    "he": "הצצה ברורה לאיך סטודיו מושן הופך תנועה של מכונה לגרפיקה בזמן אמת."
+   },
+   "tldr": {
+    "en": [
+     "‘Astral Twin’ surrounds a tall LED column with four industrial arms (it started with two), each carrying a 3D-printed tool.",
+     "The tool tips are tracked and fed into TouchDesigner, which drives a particle field; marks crossing the broad faces leave traces on the narrow sides.",
+     "Founder Kamil Nawratil stresses Volvox built the animation system, not the robots – and worries prompt-made shaders could replace hard-won experience.",
+     "The 15-person Brooklyn studio also runs ‘The Beach’, a robot drawing and erasing sand patterns at Mercer Labs, New York."
+    ],
+    "he": [
+     "״Astral Twin״ מקיף עמוד לדים גבוה בארבע זרועות תעשייתיות (התחילו עם שתיים), שכל אחת מחזיקה כלי מודפס בתלת־ממד.",
+     "קצות הכלים נעקבים ומוזנים ל־TouchDesigner שמניע שדה חלקיקים; סימנים שחוצים את הפאות הרחבות משאירים עקבות על הצדדים הצרים.",
+     "המייסד קמיל נברטיל מדגיש שהסטודיו בנה את מערכת האנימציה ולא את הרובוטים – וחושש ששיידרים שנוצרים מפרומפט יחליפו ניסיון שנצבר בעמל.",
+     "לסטודיו בן 15 האנשים מברוקלין יש גם את ״The Beach״, רובוט שמצייר ומוחק דוגמאות בחול ב־Mercer Labs בניו יורק."
+    ]
+   },
+   "entities": [
+    {
+     "name": {
+      "en": "Kamil Nawratil",
+      "he": "קמיל נברטיל"
+     },
+     "role": {
+      "en": "Volvox Labs founder",
+      "he": "מייסד Volvox Labs"
+     },
+     "q": "Kamil Nawratil Volvox Labs"
+    },
+    {
+     "name": {
+      "en": "Astral Twin",
+      "he": "Astral Twin"
+     },
+     "role": {
+      "en": "Robot-and-LED installation, OFFF 2026",
+      "he": "מיצב רובוטים ולדים, OFFF‏ 2026"
+     },
+     "img": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/volvox-labs-astral-twin-offf-barcelona-2026.webp?fit=1200%2C900&quality=80&ssl=1",
+     "watch": {
+      "url": "https://www.youtube.com/results?search_query=Volvox+Labs+Astral+Twin+OFFF",
+      "label": {
+       "en": "Find the trailer",
+       "he": "חיפוש הטריילר"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "nexus-arsenal-state-of-mind",
+   "tab": "motion",
+   "kind": "showcase",
+   "url": "https://motionographer.com/quickie/nexus-studios-arsenal-state-of-mind/",
+   "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/nexus-studios-arsenal-state-of-mind-1.jpg?fit=1200%2C675&quality=89&ssl=1",
+   "gallery": [
+    "https://s35726.pcdn.co/wp-content/uploads/2026/12/nexus-studios-arsenal-state-of-mind-2-700x394.jpg",
+    "https://s35726.pcdn.co/wp-content/uploads/2026/12/nexus-studios-arsenal-state-of-mind-3-700x394.jpg",
+    "https://s35726.pcdn.co/wp-content/uploads/2026/12/nexus-studios-arsenal-state-of-mind-4-700x394.jpg"
+   ],
+   "embed": {
+    "provider": "vimeo",
+    "id": "1209879032",
+    "label": {
+     "en": "Watch the film",
+     "he": "לצפייה בסרט"
+    }
+   },
+   "mentions": [
+    {
+     "source": "Motionographer",
+     "count": 1
+    }
+   ],
+   "title": {
+    "en": "Nexus Studios hand-draws north London for Arsenal’s first animated kit launch",
+    "he": "Nexus Studios מציירים ביד את צפון לונדון להשקת התלבושת המונפשת הראשונה של ארסנל"
+   },
+   "why": {
+    "en": "A sports-brand film that leans on brushwork and flat colour instead of CG gloss.",
+    "he": "סרט למותג ספורט שנשען על משיכות מכחול וצבע שטוח במקום ברק של CG."
+   },
+   "tldr": {
+    "en": [
+     "Director Fx Goby and Nexus made the 2026/27 third-kit film with adidas – the club’s first animated kit campaign.",
+     "Flat colour, visible brushwork and tilted angles; supporter Adwoa Aboah rises through a drawn city before it hands over to live action.",
+     "Players Noni Madueke, Steph Catley and Martin Zubimendi appear; the track is Sampa The Great’s ‘Final Form’.",
+     "2D lead Bethany Levy, art director Callum Strachan and lead animator Marylou Mao head a long hand-drawn crew."
+    ],
+    "he": [
+     "הבמאי Fx Goby ו־Nexus יצרו עם אדידס את סרט התלבושת השלישית ל־2026/27 – קמפיין התלבושת המונפש הראשון של המועדון.",
+     "צבע שטוח, משיכות מכחול גלויות וזוויות מוטות; האוהדת אדואה אבואה מתרוממת מעל עיר מצוירת עד שהיא מתחלפת בצילום חי.",
+     "מופיעים השחקנים נוני מדואקה, סטף קטלי ומרטין סובימנדי; השיר הוא ״Final Form״ של Sampa The Great.",
+     "בטאני לוי (מובילת 2D), קאלום סטרכן (ארט דיירקטור) ומרילו מאו (אנימטורית מובילה) בראש צוות ציור גדול."
+    ]
+   },
+   "entities": [
+    {
+     "name": {
+      "en": "Fx Goby",
+      "he": "Fx Goby"
+     },
+     "role": {
+      "en": "Director, Nexus Studios",
+      "he": "במאי, Nexus Studios"
+     },
+     "q": "Fx Goby director Nexus Studios"
+    },
+    {
+     "name": {
+      "en": "Arsenal State of Mind",
+      "he": "Arsenal State of Mind"
+     },
+     "role": {
+      "en": "Animated kit film with adidas",
+      "he": "סרט תלבושת מונפש עם אדידס"
+     },
+     "watch": {
+      "url": "https://vimeo.com/1209879032",
+      "label": {
+       "en": "Watch the film",
+       "he": "לצפייה בסרט"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "icrc-humanity-in-war-1984",
+   "tab": "motion",
+   "kind": "showcase",
+   "url": "https://motionographer.com/quickie/1984-london-humanity-in-war/",
+   "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/1984-london-icrc-humanity-in-war-16.jpg?fit=1200%2C670&quality=89&ssl=1",
+   "gallery": [
+    "https://s35726.pcdn.co/wp-content/uploads/2026/12/1984-london-icrc-humanity-in-war-05.jpg",
+    "https://s35726.pcdn.co/wp-content/uploads/2026/12/1984-london-icrc-humanity-in-war-06.jpg",
+    "https://s35726.pcdn.co/wp-content/uploads/2026/12/1984-london-icrc-humanity-in-war-12.jpg"
+   ],
+   "embed": {
+    "provider": "vimeo",
+    "id": "1205459795",
+    "label": {
+     "en": "Watch the film",
+     "he": "לצפייה בסרט"
+    }
+   },
+   "mentions": [
+    {
+     "source": "Motionographer",
+     "count": 1
+    }
+   ],
+   "title": {
+    "en": "One red ribbon through 80 years of war footage: 1984 London’s film for the Red Cross",
+    "he": "סרט אדום אחד דרך 80 שנות צילומי מלחמה: הסרט של 1984 London לצלב האדום"
+   },
+   "why": {
+    "en": "A single 3D element carries the whole argument – a neat lesson in motion storytelling.",
+    "he": "אלמנט תלת־ממדי אחד נושא את כל הטיעון – שיעור יפה בסיפור באמצעות תנועה."
+   },
+   "tldr": {
+    "en": [
+     "Christopher Jarrett directed, built the 3D and designed the sound for the ICRC, for its ‘Upholding Humanity in War’ conference in Jordan.",
+     "A 3D red ribbon is composited into archive footage from the Second World War onwards, printed with phrases like ‘War Within Limits’ and ‘Family United’.",
+     "The ribbon frays as the film goes on – Jarrett’s image for threats to international humanitarian law.",
+     "Footage from the ICRC and Reuters; voice-over by ICRC creative lead Nicola Eva Fell."
+    ],
+    "he": [
+     "כריסטופר ג׳ארט ביים, בנה את התלת־ממד ועיצב את הסאונד עבור הצלב האדום, לכנס ״Upholding Humanity in War״ בירדן.",
+     "סרט אדום בתלת־ממד משולב בצילומי ארכיון ממלחמת העולם השנייה ואילך, ועליו משפטים כמו ״War Within Limits״ ו״Family United״.",
+     "הסרט נפרם ככל שהסרט מתקדם – הדימוי של ג׳ארט לאיומים על המשפט ההומניטרי הבינלאומי.",
+     "צילומים מהצלב האדום ומרויטרס; קריינות: ניקולה אווה פל, המובילה הקריאייטיבית של הארגון."
+    ]
+   },
+   "entities": [
+    {
+     "name": {
+      "en": "Christopher Jarrett",
+      "he": "כריסטופר ג׳ארט"
+     },
+     "role": {
+      "en": "Director, 1984 London",
+      "he": "במאי, 1984 London"
+     },
+     "q": "Christopher Jarrett 1984 London ICRC"
+    },
+    {
+     "name": {
+      "en": "Humanity in War",
+      "he": "Humanity in War"
+     },
+     "role": {
+      "en": "ICRC film",
+      "he": "סרט לצלב האדום"
+     },
+     "watch": {
+      "url": "https://vimeo.com/1205459795",
+      "label": {
+       "en": "Watch the film",
+       "he": "לצפייה בסרט"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "design-spells-82-bfcm",
+   "tab": "motion",
+   "kind": "micro-interactions",
+   "url": "https://designspells.com/newsletters/82",
+   "image": "https://designspells.com/og.png",
+   "gallery": [],
+   "video": "https://cdn.designspells.com/videos/flighty-3.mp4",
+   "videos": [
+    {
+     "src": "https://cdn.designspells.com/videos/shopify-4.mp4"
+    },
+    {
+     "src": "https://cdn.designspells.com/videos/resend.mp4"
+    },
+    {
+     "src": "https://cdn.designspells.com/videos/mobbin-5.mp4"
+    }
+   ],
+   "mentions": [
+    {
+     "source": "Design Spells",
+     "count": 1
+    }
+   ],
+   "title": {
+    "en": "Design Spells #82: a passport you can flip in Flighty, a skateboard game for Black Friday and a Christmas logo egg",
+    "he": "Design Spells #82: דרכון שמדפדפים בו ב־Flighty, משחק סקייטבורד לבלאק פריידיי וביצת הפתעה חגיגית בלוגו"
+   },
+   "why": {
+    "en": "Four small, seasonal delight moments worth stealing.",
+    "he": "ארבעה רגעי שמחה עונתיים קטנים ששווה לגנוב."
+   },
+   "tldr": {
+    "en": [
+     "Flighty’s skeuomorphic passport has pages that flip with a physical transition (tagged mobile, motion, transition).",
+     "Shopify’s BFCM 2026 site hides a playable 3D skateboarding game on desktop.",
+     "Resend built a real-time dashboard animating the emails it sent over the BFCM weekend.",
+     "Hover Mobbin’s logo for a 3D Christmas easter egg."
+    ],
+    "he": [
+     "לדרכון הסקאומורפי של Flighty יש עמודים שמתהפכים במעבר פיזי (מתויג מובייל, מושן, מעבר).",
+     "באתר BFCM‏ 2026 של Shopify מסתתר משחק סקייטבורד תלת־ממדי שאפשר לשחק בדסקטופ.",
+     "Resend בנו דשבורד בזמן אמת שמנפיש את המיילים שנשלחו בסוף שבוע הבלאק פריידיי.",
+     "רחפו מעל הלוגו של Mobbin וקבלו ביצת הפתעה חגיגית בתלת־ממד."
+    ]
+   },
+   "entities": [
+    {
+     "name": {
+      "en": "Flighty",
+      "he": "Flighty"
+     },
+     "role": {
+      "en": "Flight-tracking app, passport spell",
+      "he": "אפליקציית מעקב טיסות, הדרכון"
+     },
+     "q": "Flighty passport animation"
+    },
+    {
+     "name": {
+      "en": "Shopify BFCM 2026",
+      "he": "Shopify BFCM 2026"
+     },
+     "role": {
+      "en": "Skateboarding game site",
+      "he": "אתר עם משחק סקייטבורד"
+     },
+     "q": "Shopify BFCM 2026 skateboarding"
+    }
+   ]
+  },
+  {
+   "id": "collect-ui-week-motion-picks",
+   "tab": "motion",
+   "kind": "micro-interactions",
+   "url": "https://collectui.com/",
+   "image": "https://collectui.com/og-image.jpg",
+   "gallery": [],
+   "mentions": [
+    {
+     "source": "Collect UI",
+     "count": 2
+    }
+   ],
+   "title": {
+    "en": "This week’s best micro-interactions: a macOS genie in WebGL, melting cards and one shimmer to rule all skeletons",
+    "he": "המיקרו־אינטראקציות הכי טובות של השבוע: אפקט ג׳יני של macOS ב־WebGL, כרטיסים שנמסים ושימר אחד לכל השלדים"
+   },
+   "why": {
+    "en": "The most stealable motion and CSS ideas from Collect UI’s daily picks.",
+    "he": "רעיונות המושן וה־CSS הכי ״גנובים״ מהבחירות היומיות של Collect UI."
+   },
+   "tldr": {
+    "en": [
+     "jhey’s ‘genie dialog v2’ uses WebGL and html-in-canvas FLIP transitions, cross-checked against macOS screen recordings.",
+     "edo_lunardi’s cards melt into currency symbols on scroll and work with Lottie, Rive, video or images – no libraries.",
+     "Tiny CSS wins: one shared shimmer across all skeleton loaders, and a one-line staggered list using sibling-index().",
+     "Plus a stretchy button, a bunny that ‘moved into’ Tran Mau Tri Tam’s sidebar and Jakub Antalik’s thinking orbs with cursor gravity."
+    ],
+    "he": [
+     "ה״genie dialog v2״ של jhey משתמש ב־WebGL ובמעברי FLIP של html-in-canvas, ומכויל מול הקלטות מסך של macOS.",
+     "הכרטיסים של edo_lunardi נמסים לסמלי מטבע בגלילה ועובדים עם Lottie‏, Rive, וידאו או תמונות – בלי ספריות.",
+     "ניצחונות CSS קטנים: שימר אחד משותף לכל שלדי הטעינה, ורשימה מדורגת בשורה אחת עם sibling-index().",
+     "ועוד: כפתור נמתח, ארנב ש״עבר לגור״ בסיידבר של טראן מאו טרי טאם, וכדורי ״חשיבה״ עם כבידת סמן של יאקוב אנטליק."
+    ]
+   },
+   "entities": [
+    {
+     "name": {
+      "en": "jhey",
+      "he": "jhey"
+     },
+     "role": {
+      "en": "Genie dialog in WebGL",
+      "he": "דיאלוג ג׳יני ב־WebGL"
+     },
+     "q": "jhey genie dialog webgl"
+    },
+    {
+     "name": {
+      "en": "edo_lunardi",
+      "he": "edo_lunardi"
+     },
+     "role": {
+      "en": "Cards melting into currency symbols",
+      "he": "כרטיסים שנמסים לסמלי מטבע"
+     },
+     "q": "edo_lunardi cards melting currency scroll"
+    },
+    {
+     "name": {
+      "en": "Jakub Antalik",
+      "he": "יאקוב אנטליק"
+     },
+     "role": {
+      "en": "Thinking orbs with cursor gravity",
+      "he": "כדורי חשיבה עם כבידת סמן"
+     },
+     "q": "Jakub Antalik thinking orbs"
+    }
+   ]
+  },
+  {
+   "id": "jake-bartlett-after-effects-tools",
+   "tab": "motion",
+   "kind": "tool",
+   "url": "https://docs.jakeinmotion.com/proof/",
+   "image": "https://docs.jakeinmotion.com/images/proof-panel.png",
+   "gallery": [],
+   "mentions": [
+    {
+     "source": "Jake Bartlett",
+     "count": 1
+    }
+   ],
+   "title": {
+    "en": "Spell check for After Effects, finally: Jake Bartlett’s Proof, plus a real glyph panel and free batch renaming",
+    "he": "בדיקת איות לאפטר אפקטס, סוף־סוף: Proof של ג׳ייק ברטלט, ועוד פאנל גליפים אמיתי ושינוי שמות מרוכז בחינם"
+   },
+   "why": {
+    "en": "Three tools that fill gaps motion designers have complained about for years.",
+    "he": "שלושה כלים שממלאים חורים שמושניסטים מתלוננים עליהם כבר שנים."
+   },
+   "tldr": {
+    "en": [
+     "Proof ($18) scans a whole project – even precomps and Source Text keyframes – for typos, double spaces, repeated words and leftover placeholder text, in nine bundled languages.",
+     "It also flags text that’s on screen too briefly, outside title safe or low in contrast, and fixes it in the layer without losing styling.",
+     "Glyphs ($8) shows every character in the selected layer’s font for double-click insertion, surfaces alternates and ligatures, and adds colour emoji as shape layers.",
+     "Quick Namer 2 (free) batch-renames layers, groups, effects, masks and project items with patterns and previews – and updates expressions that reference them."
+    ],
+    "he": [
+     "Proof‏ (18$) סורק פרויקט שלם – כולל פריקומפים וקיפריימים של Source Text – ומוצא שגיאות כתיב, רווחים כפולים, מילים חוזרות וטקסט דמה שנשכח, בתשע שפות מובנות.",
+     "הוא גם מסמן טקסט שמופיע על המסך קצר מדי, מחוץ לאזור הבטוח או בניגודיות נמוכה, ומתקן בתוך השכבה בלי לאבד עיצוב.",
+     "Glyphs‏ (8$) מציג כל תו בפונט של השכבה להוספה בלחיצה כפולה, חושף חלופות וליגטורות, ומוסיף אימוג׳י צבעוניים כשכבות צורה.",
+     "Quick Namer 2 (חינם) משנה שמות של שכבות, קבוצות, אפקטים, מסכות ופריטי פרויקט בבת אחת לפי תבניות עם תצוגה מקדימה – ומעדכן אקספרשנים שמפנים אליהם."
+    ]
+   },
+   "entities": [
+    {
+     "name": {
+      "en": "Jake Bartlett",
+      "he": "ג׳ייק ברטלט"
+     },
+     "role": {
+      "en": "Motion designer and tool maker (Jake In Motion)",
+      "he": "מושניסט ויוצר כלים (Jake In Motion)"
+     },
+     "q": "Jake Bartlett After Effects Proof Glyphs",
+     "watch": {
+      "url": "https://www.youtube.com/results?search_query=Jake+Bartlett+Proof+Glyphs+Quick+Namer+After+Effects",
+      "label": {
+       "en": "Find the trailer",
+       "he": "חיפוש הטריילר"
+      }
+     }
+    },
+    {
+     "name": {
+      "en": "Proof",
+      "he": "Proof"
+     },
+     "role": {
+      "en": "Spell check panel for After Effects",
+      "he": "פאנל בדיקת איות לאפטר אפקטס"
+     },
+     "img": "https://docs.jakeinmotion.com/images/proof-panel.png"
+    }
+   ]
+  },
+  {
+   "id": "not-boring-camera-app-of-the-year",
+   "tab": "motion",
+   "kind": "case study",
+   "url": "https://www.geekwire.com/2026/not-boring-at-all-tiny-seattle-studios-camera-app-wins-apples-iphone-app-of-the-year/",
+   "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/notboringcamera1-copy.jpg",
+   "gallery": [
+    "https://cdn.geekwire.com/wp-content/uploads/2026/12/andyallen-898x1260.jpeg"
+   ],
+   "mentions": [
+    {
+     "source": "Short of the Week",
+     "count": 1
+    }
+   ],
+   "title": {
+    "en": "A two-person studio’s chunky, dial-driven camera app is Apple’s iPhone App of the Year",
+    "he": "אפליקציית מצלמה עם חוגות גדולות מסטודיו של שני אנשים היא אפליקציית האייפון של השנה של אפל"
+   },
+   "why": {
+    "en": "Proof that tactile, opinionated interface design can still beat the defaults.",
+    "he": "הוכחה שעיצוב ממשק מוחשי ועם דעה עדיין יכול לנצח את ברירת המחדל."
+   },
+   "tldr": {
+    "en": [
+     "(Not Boring) Camera centres on big dials and buttons, with auto or manual aperture, shutter and ISO and customisable camera skins.",
+     "Its ‘Super Raw’ pipeline skips the iPhone’s multi-frame blending and noise reduction to keep what the sensor actually saw.",
+     "Not Boring Software is Andy Allen and Mark Dawson in West Seattle, with no outside funding; Camera is their sixth app.",
+     "It’s Allen’s second App of the Year after FiftyThree’s Paper (2012) – and he co-founded Short of the Week, which flagged the win."
+    ],
+    "he": [
+     "(Not Boring) Camera בנויה סביב חוגות וכפתורים גדולים, עם צמצם, תריס ו־ISO אוטומטיים או ידניים ו״עורות״ מצלמה להתאמה.",
+     "צינור ה־״Super Raw״ שלה מדלג על מיזוג הפריימים והפחתת הרעש של האייפון, כדי לשמור את מה שהחיישן באמת ראה.",
+     "Not Boring Software הם אנדי אלן ומרק דוסון מווסט סיאטל, בלי השקעה חיצונית; המצלמה היא האפליקציה השישית שלהם.",
+     "זו הפעם השנייה שאלן זוכה באפליקציית השנה, אחרי Paper של FiftyThree ב־2012 – והוא גם ממייסדי Short of the Week, שדיווח על הזכייה."
+    ]
+   },
+   "entities": [
+    {
+     "name": {
+      "en": "Andy Allen",
+      "he": "אנדי אלן"
+     },
+     "role": {
+      "en": "Co-founder and CEO, Not Boring Software",
+      "he": "מייסד־שותף ומנכ״ל Not Boring Software"
+     },
+     "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/andyallen-898x1260.jpeg"
+    },
+    {
+     "name": {
+      "en": "(Not Boring) Camera",
+      "he": "(Not Boring) Camera"
+     },
+     "role": {
+      "en": "Apple’s 2026 iPhone App of the Year",
+      "he": "אפליקציית האייפון של השנה של אפל ל־2026"
+     },
+     "q": "Not Boring Camera app"
+    }
+   ]
+  },
+  {
+   "id": "plnty-yam-ben-adiva",
+   "tab": "ai",
+   "kind": "tool",
+   "lang": "he",
+   "url": "https://www.prtfl.co.il/archives/279885",
+   "image": "https://www.prtfl.co.il/wp-content/uploads/2026/12/plnty-rothko-board_dor_2026-11-04-v1_yamb0x_2026-11-22-v1.png",
+   "gallery": [
+    "https://www.prtfl.co.il/wp-content/uploads/2026/12/plnty-canvas-board_dor_2026-11-04-v1_yamb0x_2026-11-22-v1.png",
+    "https://www.prtfl.co.il/wp-content/uploads/2026/12/plnty-link-gallery_dor_2026-11-04-v1_yamb0x_2026-11-22-v1.png"
+   ],
+   "mentions": [
+    {
+     "source": "Portfolio",
+     "count": 1
+    }
+   ],
+   "title": {
+    "en": "Giving control back to designers: Yam Ben Adiva and Hezi Yaakov’s AI tool Plnty skips the chatbot",
+    "he": "להחזיר את השליטה למעצבים: Plnty, כלי ה־AI של ים בן אדיבה וחזי יעקב, מוותר על הצ׳טבוט"
+   },
+   "why": {
+    "en": "An Israeli motion designer’s answer to designers who hate prompting.",
+    "he": "התשובה של מושניסט ישראלי למעצבים ששונאים לכתוב פרומפטים."
+   },
+   "tldr": {
+    "en": [
+     "Ben Adiva (studio Yambo, founded 2013) and ex-Wix creative lead Yaakov met about 15 years ago at broadcast motion studio Prometheus.",
+     "Plnty runs work in parallel branches on a visual board – results can be grouped, filtered, kept or chained, with drag-and-drop instead of node wiring.",
+     "‘Creative agents’ act like a small team that tries, reviews and discusses; a lead agent called ‘Rotko’ turns a brief into moodboards, a brand canvas and early concepts.",
+     "Ben Adiva’s claim: the designer’s intent and selection make the result theirs; he admits models trained on artists’ work produce ‘averages’. No pricing published."
+    ],
+    "he": [
+     "בן אדיבה (סטודיו Yambo, נוסד ב־2013) ויעקב, לשעבר מוביל קריאייטיב בוויקס, נפגשו לפני כ־15 שנה בסטודיו המושן לשידור ״פרומתאוס״.",
+     "Plnty מריץ עבודה בענפים מקבילים על לוח ויזואלי – אפשר לקבץ, לסנן, לשמור או לשרשר תוצאות, בגרירה ושחרור במקום חיווט נודים.",
+     "״סוכנים יצירתיים״ פועלים כמו צוות קטן שמנסה, בודק ומתדיין; סוכן מוביל בשם ״רותקו״ הופך בריף ללוחות השראה, קנבס מותג וקונספטים ראשונים.",
+     "הטענה של בן אדיבה: הכוונה והבחירה של המעצב הופכות את התוצאה לשלו; הוא מודה שמודלים שאומנו על יצירות אמנים מייצרים ״ממוצעים״. מחיר לא פורסם."
+    ]
+   },
+   "entities": [
+    {
+     "name": {
+      "en": "Yam Ben Adiva",
+      "he": "ים בן אדיבה"
+     },
+     "role": {
+      "en": "Motion designer, studio Yambo; Plnty co-founder",
+      "he": "מושניסט, סטודיו Yambo; ממייסדי Plnty"
+     },
+     "img": "https://www.prtfl.co.il/wp-content/uploads/2026/12/yam-hezi-nov2026_yamb0x_2026-11-22-v2-צילום-דור-שגיב.png"
+    },
+    {
+     "name": {
+      "en": "Plnty",
+      "he": "Plnty"
+     },
+     "role": {
+      "en": "Visual, agent-based AI tool for designers",
+      "he": "כלי AI ויזואלי מבוסס סוכנים למעצבים"
+     },
+     "q": "plnty.app"
+    }
+   ]
+  },
+  {
+   "id": "collect-ui-hand-vs-agent",
+   "tab": "ai",
+   "kind": "trend",
+   "url": "https://collectui.com/",
+   "image": "https://collectui.com/og-image.jpg",
+   "gallery": [],
+   "mentions": [
+    {
+     "source": "Collect UI",
+     "count": 2
+    }
+   ],
+   "title": {
+    "en": "‘Made by humans’ vs. ‘Model: GPT-6.3’: the AI-versus-hand debate is now in the captions",
+    "he": "״נעשה בידי בני אדם״ מול ״מודל: GPT-6.3״: הוויכוח בין AI לעבודת יד עבר לכיתובים"
+   },
+   "why": {
+    "en": "Designers on Collect UI now label how their work was made – both ways.",
+    "he": "מעצבים ב־Collect UI מסמנים עכשיו איך העבודה נעשתה – לשני הכיוונים."
+   },
+   "tldr": {
+    "en": [
+     "Steve Lauda posted a 1-hour sprint ‘designing manually by hand’ so he wouldn’t forget design isn’t ‘simply steering agents’.",
+     "Jessy Barret’s Calesto app icon was pitched as ‘simple, modern and made by humans’.",
+     "On the other side: a ‘magical dark mode toggle’ credited to GPT-6.3 Astra, Amir Mushich declaring ‘Liquid Glass is finally solved’ thanks to Astra 6.3, and custom mockup tools built with it.",
+     "And a self-aware question: ‘Can I put “design engineer” in my bio now or is that cringe?’"
+    ],
+    "he": [
+     "סטיב לאודה פרסם ספרינט של שעה ״בעיצוב ידני״ כדי לא לשכוח שעיצוב הוא לא ״רק לנווט סוכנים״.",
+     "אייקון האפליקציה Calesto של ג׳סי בארט הוצג כ״פשוט, מודרני ונעשה בידי בני אדם״.",
+     "ומהצד השני: ״מתג מצב כהה קסום״ שנזקף לזכות GPT-6.3 Astra, אמיר מושיץ שמכריז ש״Liquid Glass סוף־סוף נפתר״ בזכות Astra 6.3, וכלי מוקאפ שנבנו איתו.",
+     "ושאלה עם מודעות עצמית: ״אפשר כבר לכתוב ׳design engineer׳ בביו או שזה קרינג׳?״"
+    ]
+   },
+   "entities": [
+    {
+     "name": {
+      "en": "Steve Lauda",
+      "he": "סטיב לאודה"
+     },
+     "role": {
+      "en": "1-hour hand-design sprint",
+      "he": "ספרינט עיצוב ידני של שעה"
+     },
+     "q": "stevelauda design sprint by hand"
+    },
+    {
+     "name": {
+      "en": "Amir Mushich",
+      "he": "אמיר מושיץ"
+     },
+     "role": {
+      "en": "Liquid Glass lab experiment",
+      "he": "ניסוי Liquid Glass"
+     },
+     "q": "Amir Mushich liquid glass lab"
+    }
+   ]
+  },
+  {
+   "id": "black-sea-animation-workshop",
+   "tab": "career",
+   "kind": "event",
+   "url": "https://www.cartoonbrew.com/events/black-sea-animation-workshop-269819.html",
+   "image": "https://www.cartoonbrew.com/wp-content/uploads/2026/11/Red-Sea-2026.jpg",
+   "gallery": [
+    "https://www.cartoonbrew.com/wp-content/uploads/2026/11/Fox-Fox.jpg",
+    "https://www.cartoonbrew.com/wp-content/uploads/2026/11/Fin.jpg"
+   ],
+   "mentions": [
+    {
+     "source": "Cartoon Brew",
+     "count": 1
+    }
+   ],
+   "title": {
+    "en": "Inside the Black Sea Animation Workshop: five days, six pitches and five slots at Annecy’s market",
+    "he": "בתוך סדנת האנימציה של הים השחור: חמישה ימים, שישה פיצ׳ים וחמישה מקומות בשוק של אנסי"
+   },
+   "why": {
+    "en": "A model for how a small regional lab gets young directors from idea to industry.",
+    "he": "מודל לאיך מעבדה אזורית קטנה מביאה במאים צעירים מרעיון לתעשייה."
+   },
+   "tldr": {
+    "en": [
+     "The third edition ran Nov 24–28 in Istanbul; founded in 2024 by Georgia’s Mariam Kandelaki with festivals from Bulgaria, Romania, Türkiye and Ukraine.",
+     "Eleven short projects took part, mentored by French veterans Corinne Destombes and Olivier Catherin; Azerbaijan joined this year.",
+     "Chris Robinson follows six, from Bulgaria’s ‘FOX FOX MATCHBOX’ to Ukraine’s ‘Bipolar Days’ and Romania’s ‘FIN’.",
+     "Five projects go to a Black Sea pitch at Mifa in June 2027, plus French residencies, CEE Animation Forum accreditation and Animest’s workshop for women filmmakers."
+    ],
+    "he": [
+     "המהדורה השלישית נערכה ב־24–28 בנובמבר באיסטנבול; את הסדנה הקימה ב־2024 מרים קנדלאקי מגאורגיה, יחד עם פסטיבלים מבולגריה, רומניה, טורקיה ואוקראינה.",
+     "השתתפו 11 פרויקטים קצרים בהנחיית הוותיקים הצרפתים קורין דסטומב ואוליבייה קתרין; אזרבייג׳ן הצטרפה השנה.",
+     "כריס רובינסון עוקב אחרי שישה, מ״FOX FOX MATCHBOX״ הבולגרי ועד ״Bipolar Days״ האוקראיני ו״FIN״ הרומני.",
+     "חמישה פרויקטים יוצגו בפיצ׳ מיוחד ב־Mifa ביוני 2027, ויש גם רזידנסים בצרפת, אקרדיטציה ל־CEE Animation Forum וסדנה של Animest ליוצרות."
+    ]
+   },
+   "entities": [
+    {
+     "name": {
+      "en": "Mariam Kandelaki",
+      "he": "מרים קנדלאקי"
+     },
+     "role": {
+      "en": "Founder, SaqAnima (Georgia)",
+      "he": "מייסדת SaqAnima (גאורגיה)"
+     },
+     "q": "Mariam Kandelaki SaqAnima"
+    },
+    {
+     "name": {
+      "en": "Mifa",
+      "he": "Mifa"
+     },
+     "role": {
+      "en": "Annecy’s market, June 2027 pitch",
+      "he": "השוק של אנסי, פיצ׳ ביוני 2027"
+     },
+     "q": "Mifa Annecy market pitch"
+    }
+   ]
+  },
+  {
+   "id": "ukraine-animation-festivals-diary",
+   "tab": "career",
+   "kind": "first person",
+   "url": "https://www.cartoonbrew.com/festivals/chris-robinson-animation-festivals-wartime-ukraine-270736.html",
+   "image": "https://www.cartoonbrew.com/wp-content/uploads/2026/12/Dnipranima-Headline.jpg",
+   "gallery": [
+    "https://www.cartoonbrew.com/wp-content/uploads/2026/12/Train-Evacuation-scaled.jpg",
+    "https://www.cartoonbrew.com/wp-content/uploads/2026/12/Shelled-Building-in-Kyiv.jpg"
+   ],
+   "mentions": [
+    {
+     "source": "Cartoon Brew",
+     "count": 1
+    }
+   ],
+   "title": {
+    "en": "I can’t go on, I’ll go on: a diary of animation festivals in wartime Ukraine",
+    "he": "אני לא יכול להמשיך, אני אמשיך: יומן פסטיבלי אנימציה באוקראינה בזמן מלחמה"
+   },
+   "why": {
+    "en": "Ottawa’s festival director on the people who keep screenings going between air-raid sirens.",
+    "he": "מנהל פסטיבל אוטווה על האנשים שממשיכים להקרין בין אזעקה לאזעקה."
+   },
+   "tldr": {
+    "en": [
+     "Chris Robinson attended Linoleum in Kyiv (early October, at UNIT.City) and the new Dnipranima in Dnipro a week later.",
+     "Linoleum’s Anastasiya Verlinska planned around air raids, backup power and closures; a siren went off as she began her opening remarks.",
+     "Dnipranima, founded by Mykyta Lyskov, mixed new international shorts with restored Ukrainian classics from the Dovzhenko Centre.",
+     "A postscript: on Oct 29 a drone hit a platform at Dnipro’s central station, killing at least 15 – 18 days after Robinson left from it."
+    ],
+    "he": [
+     "כריס רובינסון היה בפסטיבל לינוליאום בקייב (תחילת אוקטובר, ב־UNIT.City) ובפסטיבל החדש Dnipranima בדניפרו שבוע אחר כך.",
+     "אנסטסיה ורלינסקה מלינוליאום תכננה סביב אזעקות, חשמל גיבוי וסגירות; אזעקה נשמעה בדיוק כשהתחילה את דברי הפתיחה.",
+     "Dnipranima, שהקים מיקיטה ליסקוב, שילב סרטים קצרים בינלאומיים חדשים עם קלאסיקות אוקראיניות משוחזרות ממרכז דובז׳נקו.",
+     "ובסוף: ב־29 באוקטובר רחפן פגע ברציף בתחנה המרכזית של דניפרו והרג לפחות 15 – 18 ימים אחרי שרובינסון יצא ממנה."
+    ]
+   },
+   "entities": [
+    {
+     "name": {
+      "en": "Chris Robinson",
+      "he": "כריס רובינסון"
+     },
+     "role": {
+      "en": "Artistic director, Ottawa International Animation Festival",
+      "he": "מנהל אמנותי, פסטיבל האנימציה של אוטווה"
+     },
+     "q": "Chris Robinson Ottawa animation festival"
+    },
+    {
+     "name": {
+      "en": "Linoleum",
+      "he": "לינוליאום"
+     },
+     "role": {
+      "en": "Kyiv animation festival",
+      "he": "פסטיבל אנימציה בקייב"
+     },
+     "q": "Linoleum festival Kyiv animation"
+    }
+   ]
+  },
+  {
+   "id": "rob-istabyou-anatomy-tattoo",
+   "tab": "israel",
+   "kind": "illustration",
+   "lang": "he",
+   "url": "https://www.prtfl.co.il/archives/280218",
+   "image": "https://www.prtfl.co.il/wp-content/uploads/2026/12/rob-tattoo-main.jpg",
+   "gallery": [
+    "https://www.prtfl.co.il/wp-content/uploads/2026/12/rob-tattooing.jpg",
+    "https://www.prtfl.co.il/wp-content/uploads/2026/12/rob-experimental.jpg"
+   ],
+   "mentions": [
+    {
+     "source": "Portfolio",
+     "count": 1
+    }
+   ],
+   "title": {
+    "en": "Rob (ISTABYOU): tattoos drawn from old anatomy books and tribal art",
+    "he": "רוב (ISTABYOU): קעקועים שנולדו מספרי אנטומיה ישנים ומאמנות שבטית"
+   },
+   "why": {
+    "en": "A Tel Aviv tattooist whose flash works just as well as prints and graphics.",
+    "he": "מקעקע תל־אביבי שהפלאש שלו עובד באותה מידה כהדפסים וכגרפיקה."
+   },
+   "tldr": {
+    "en": [
+     "The 28-year-old from Afula is self-taught, has tattooed for about four years and left visual communication studies after a year to focus on it.",
+     "His main style is traditional black-and-grey with thick lines and strong shading; looser experimental pieces start fast in marker.",
+     "Medical illustrations are his main reference, mixed with tribal art; he’s adding dotwork and plans to bring in colour.",
+     "He works at BEZDNA in Tel Aviv – tattoo studio, screen-printing workshop and clothing shop – and prints the studio’s apparel."
+    ],
+    "he": [
+     "בן 28 מעפולה, אוטודידקט, מקעקע כארבע שנים ועזב לימודי תקשורת חזותית אחרי שנה כדי להתמקד בזה.",
+     "הסגנון המרכזי שלו מסורתי בשחור־אפור עם קווים עבים והצללה חזקה; עבודות ניסיוניות משוחררות יותר מתחילות מהר בטוש.",
+     "איורים רפואיים הם הרפרנס העיקרי שלו, משולבים באמנות שבטית; הוא מוסיף דוטוורק ומתכנן להכניס צבע.",
+     "הוא עובד ב־BEZDNA בתל אביב – סטודיו קעקועים, סדנת הדפס משי וחנות בגדים – ומדפיס את בגדי הסטודיו."
+    ]
+   },
+   "entities": [
+    {
+     "name": {
+      "en": "Rob (ISTABYOU)",
+      "he": "רוב (ISTABYOU)"
+     },
+     "role": {
+      "en": "Tattoo artist and graphic designer",
+      "he": "מקעקע ומעצב גרפי"
+     },
+     "img": "https://www.prtfl.co.il/wp-content/uploads/2026/12/rob-tattooing.jpg"
+    },
+    {
+     "name": {
+      "en": "BEZDNA",
+      "he": "BEZDNA"
+     },
+     "role": {
+      "en": "Tattoo, screen-print and clothing space, Tel Aviv",
+      "he": "קעקועים, הדפס משי ובגדים, תל אביב"
+     },
+     "q": "BEZDNA Tel Aviv tattoo"
+    }
+   ]
+  },
+  {
+   "id": "albi-tzarfati-gate",
+   "tab": "israel",
+   "kind": "showcase",
+   "lang": "he",
+   "url": "https://www.prtfl.co.il/archives/279335",
+   "image": "https://www.prtfl.co.il/wp-content/uploads/2026/12/albi-tzarfati-shaar-installation.jpg",
+   "gallery": [
+    "https://www.prtfl.co.il/wp-content/uploads/2026/12/albi-tzarfati-shaar-installation-1280x540.jpg",
+    "https://www.prtfl.co.il/wp-content/uploads/2026/12/IMGL0100-2.jpg"
+   ],
+   "mentions": [
+    {
+     "source": "Portfolio",
+     "count": 1
+    }
+   ],
+   "title": {
+    "en": "27 breathing light tables: Albi Tzarfati’s ‘Gate’ brings an ancient stone circle into Jerusalem’s Museum for Islamic Art",
+    "he": "27 שולחנות אור שנושמים: ״שער״ של אלבי צרפתי מביא מעגל אבנים קדום למוזיאון לאמנות האסלאם בירושלים"
+   },
+   "why": {
+    "en": "A lighting-design installation built to wake up ‘sleeping’ museums.",
+    "he": "מיצב של עיצוב תאורה שנבנה כדי להעיר מוזיאונים ״ישנים״."
+   },
+   "tldr": {
+    "en": [
+     "Inspired by Rujm el-Hiri, the Golan’s concentric basalt circles aligned with solstice sunrises.",
+     "27 light tables in eight types and heights stand in rings on a 7.3-metre pale carpet, each casting a red halo on the floor.",
+     "Tops are hand-folded silk or raw paper under glass; the light rises and falls like breathing, with whale song in the background.",
+     "Part of ‘Circles of Light’, on until January 30, 2027; the entrance has his red-silk chandelier ‘Rose of the Desert’."
+    ],
+    "he": [
+     "בהשראת רוג׳ום אל־הירי, מעגלי הבזלת הקונצנטריים ברמת הגולן שמכוונים לזריחות ההיפוך.",
+     "27 שולחנות אור בשמונה סוגים וגבהים עומדים במעגלים על שטיח בהיר בקוטר 7.3 מטר, וכל אחד מטיל הילה אדומה על הרצפה.",
+     "המשטחים עשויים משי מקופל ביד או נייר גולמי מתחת לזכוכית; האור עולה ויורד כמו נשימה, ושירת לווייתנים ברקע.",
+     "חלק מהתערוכה ״מעגלי אור״, עד 30 בינואר 2027; בכניסה – נברשת המשי האדומה שלו ״ורד המדבר״."
+    ]
+   },
+   "entities": [
+    {
+     "name": {
+      "en": "Albi Tzarfati",
+      "he": "אלבי צרפתי"
+     },
+     "role": {
+      "en": "Artist and lighting designer",
+      "he": "אמן ומעצב תאורה"
+     },
+     "img": "https://www.prtfl.co.il/wp-content/uploads/2026/12/IMGL0100-2.jpg"
+    },
+    {
+     "name": {
+      "en": "Museum for Islamic Art",
+      "he": "המוזיאון לאמנות האסלאם"
+     },
+     "role": {
+      "en": "Jerusalem; ‘Circles of Light’ to Jan 30, 2027",
+      "he": "ירושלים; ״מעגלי אור״ עד 30 בינואר 2027"
+     },
+     "q": "Museum for Islamic Art Jerusalem Circles of Light"
+    }
+   ]
+  },
+  {
+   "id": "phoenix-campus-museum-hove",
+   "tab": "israel",
+   "kind": "interview",
+   "lang": "he",
+   "url": "https://www.prtfl.co.il/archives/279701",
+   "image": "https://www.prtfl.co.il/wp-content/uploads/2026/12/2-roni-install-2.jpg",
+   "gallery": [
+    "https://www.prtfl.co.il/wp-content/uploads/2026/12/2-roni-install-2-1280x540.jpg",
+    "https://www.prtfl.co.il/wp-content/uploads/2026/12/1-roni-install-11.jpg"
+   ],
+   "mentions": [
+    {
+     "source": "Portfolio",
+     "count": 1
+    }
+   ],
+   "title": {
+    "en": "‘We built a real museum on campus’: the Phoenix collection opens 16 floors – and nearly half its new-art sale is gone",
+    "he": "״בנינו ממש מוזיאון בקמפוס״: אוסף הפניקס נפתח ב־16 קומות – וכמעט חצי מתערוכת המכירה כבר נמכר"
+   },
+   "why": {
+    "en": "A corporate collection closed for decades becomes a museum – and a market for young Israeli artists.",
+    "he": "אוסף תאגידי שהיה סגור עשרות שנים הופך למוזיאון – ולשוק לאמנים ישראלים צעירים."
+   },
+   "tldr": {
+    "en": [
+     "Curator Roni Cohen-Binyamini hung about 800 of roughly 1,350 works across about 16 office floors, each with a period theme, in Rishon LeZion.",
+     "‘Hove: New Art’, co-curated with artist Eli Patel and advised by Christie’s Israel chair Roni Gilat Behar, sells mid-career and emerging artists’ work.",
+     "Nearly half has reportedly sold; 18 works go to public auction, proceeds go to the artists and Phoenix buys one work from each.",
+     "Visits are by guided tour only, with a public booking system in preparation; ‘Hove’ closes January 2, 2027."
+    ],
+    "he": [
+     "האוצרת רוני כהן־בנימיני תלתה כ־800 מתוך כ־1,350 עבודות על פני כ־16 קומות משרדים, כל קומה בנושא תקופתי, בראשון לציון.",
+     "״הווה: אמנות חדשה״, באוצרות משותפת עם האמן אלי פטל ובייעוץ רוני גילת־בהר, יו״ר כריסטי׳ס ישראל, מוכרת עבודות של אמנים באמצע הקריירה ובתחילתה.",
+     "לפי הדיווח כמעט חצי כבר נמכר; 18 עבודות יעלו למכירה פומבית, ההכנסות לאמנים, והפניקס קונה עבודה אחת מכל אמן.",
+     "הביקור בסיורים מודרכים בלבד, ומערכת הרשמה לקהל בהכנה; ״הווה״ ננעלת ב־2 בינואר 2027."
+    ]
+   },
+   "entities": [
+    {
+     "name": {
+      "en": "Roni Cohen-Binyamini",
+      "he": "רוני כהן־בנימיני"
+     },
+     "role": {
+      "en": "Curator, Phoenix collection",
+      "he": "אוצרת אוסף הפניקס"
+     },
+     "q": "רוני כהן בנימיני אוסף הפניקס"
+    },
+    {
+     "name": {
+      "en": "Hove: New Art",
+      "he": "הווה: אמנות חדשה"
+     },
+     "role": {
+      "en": "Sale exhibition to Jan 2, 2027",
+      "he": "תערוכת מכירה עד 2 בינואר 2027"
+     },
+     "q": "Phoenix museum campus Rishon LeZion Hove"
+    }
+   ]
+  },
+  {
+   "id": "mor-hemed-knesset-suit",
+   "tab": "israel",
+   "kind": "news",
+   "lang": "he",
+   "url": "https://www.prtfl.co.il/archives/279873",
+   "image": "https://www.prtfl.co.il/wp-content/uploads/2026/12/liranavishar.jpg",
+   "gallery": [],
+   "mentions": [
+    {
+     "source": "Portfolio",
+     "count": 1
+    }
+   ],
+   "title": {
+    "en": "The suit that reached the Knesset: designer Mor Hemed on the print everyone argued about",
+    "he": "החליפה שהגיעה לכנסת: המעצבת מור חמד על ההדפס שכולם התווכחו עליו"
+   },
+   "why": {
+    "en": "The most-discussed piece of Israeli design this week was worn at a swearing-in.",
+    "he": "פריט העיצוב הישראלי הכי מדובר השבוע נלבש בטקס השבעה."
+   },
+   "tldr": {
+    "en": [
+     "Finance Minister Liran Avishar Ben-Horin wore Hemed’s multicoloured printed suit at the Dec 10 swearing-in, sparking praise and mockery online.",
+     "The print mixes botanical motifs and black line drawings on cream with red-orange and yellow geometric blocks, finished with a wide round-buckle belt.",
+     "It wasn’t made for the ceremony: Hemed made just three units, all sold, from fabric she’d kept from a designer who left Israel.",
+     "Hemed (label Mors) studied at Bezalel, trained at Alexander McQueen’s London studio and works with a single seamstress."
+    ],
+    "he": [
+     "שרת האוצר לירן אבישר בן־חורין לבשה את החליפה המודפסת והצבעונית של חמד בטקס ההשבעה ב־10 בדצמבר, ועוררה ברשת שבחים ולעג.",
+     "ההדפס משלב מוטיבים בוטניים וקווי רישום שחורים על רקע שמנת עם גושים גאומטריים באדום־כתום וצהוב, וחגורה רחבה עם אבזם עגול.",
+     "היא לא נתפרה לטקס: חמד ייצרה רק שלוש יחידות, כולן נמכרו, מבד ששמרה ממעצבת שעזבה את הארץ.",
+     "חמד (המותג Mors) למדה בבצלאל, התמחתה בסטודיו של אלכסנדר מקווין בלונדון ועובדת עם תופרת אחת."
+    ]
+   },
+   "entities": [
+    {
+     "name": {
+      "en": "Mor Hemed",
+      "he": "מור חמד"
+     },
+     "role": {
+      "en": "Fashion designer, label Mors",
+      "he": "מעצבת אופנה, המותג Mors"
+     },
+     "q": "מור חמד מעצבת"
+    },
+    {
+     "name": {
+      "en": "Liran Avishar Ben-Horin",
+      "he": "לירן אבישר בן־חורין"
+     },
+     "role": {
+      "en": "Finance Minister",
+      "he": "שרת האוצר"
+     },
+     "img": "https://www.prtfl.co.il/wp-content/uploads/2026/12/liranavishar.jpg"
+    }
+   ]
+  }
+ ],
+ "filtered": {
+  "en": "Sponsored content (Cartoon Brew’s ‘For Your Consideration’ emails for ‘Wildwood’, ‘TED: The Animated Series’ and ‘Iron Boy’ plus its ‘Toy Story 5’, ‘X-Men ’97’ and ‘Maul’ banners; Motionographer’s Pentera AI ad-challenge mailing; Design Spells’ Readymag sponsor; Collect UI’s sponsors; Portfolio’s lecture ads), Cartoon Brew’s accidental duplicate send of the Dec 18 issue, stories outside the brief (EA’s merger kept as a trend only, Dandelooo’s preschool series, Portfolio’s ‘Dune 3’ review, restaurants, interiors, shopping and theatre pieces), stories covered in recent issues (the Game Awards’ ‘Resident Evil’ anthology, Letterboxd’s sale, ‘In Waves’), Short of the Week items we couldn’t verify (Wallace & Gromit streaming on YouTube, the Short Film Studio grants, Stephen Follows’ research), the festival screening-fee petition (Screen Daily’s page shows no date or image), repeats across Collect UI’s seven daily issues (Wednesday and Saturday were read in full), and Google Alert noise (a Disneyland Paris ride, a Netflix listicle, YouTube uploads). Design Reviewed’s Piet Zwart email arrived as HTML only, so the item links to his Design Reviewed profile; Haaretz’s ‘Ray Gunn’ review is paywalled and is cited from the alert. The Hebrew Academy’s language newsletter is left for you to read.",
+  "he": "תוכן ממומן (מיילי ״For Your Consideration״ של Cartoon Brew ל־״Wildwood״, ״TED: The Animated Series״ ו־״Iron Boy״ והבאנרים של ״צעצוע של סיפור 5״, ״X-Men ’97״ ו־״Maul״; מייל אתגר הפרסומת של Pentera ב־Motionographer; נותן החסות Readymag ב־Design Spells; נותני החסות של Collect UI; פרסומות ההרצאות של פורטפוליו), שליחה כפולה בטעות של גיליון 18 בדצמבר של Cartoon Brew, כתבות מחוץ לתחום (המיזוג של EA נשאר רק כטרנד, סדרת הגיל הרך של Dandelooo, הביקורת של פורטפוליו על ״חולית 3״, מסעדות, עיצוב פנים, קניות ותיאטרון), כתבות שסוקרו בגיליונות האחרונים (אנתולוגיית ״Resident Evil״ מטקס The Game Awards, מכירת Letterboxd, ״In Waves״), פריטים של Short of the Week שלא הצלחנו לאמת (וואלאס וגרומיט ביוטיוב, מענקי Short Film Studio, המחקר של סטיבן פולוז), עצומת דמי ההקרנה לפסטיבלים (בעמוד של Screen Daily אין תאריך או תמונה), חזרות בין שבעת הגיליונות היומיים של Collect UI (גיליונות רביעי ושבת נקראו במלואם), ורעש מ־Google Alerts (מתקן בדיסנילנד פריז, רשימה של נטפליקס, סרטוני יוטיוב). המייל של Design Reviewed על פיט זוורט הגיע ב־HTML בלבד, ולכן הפריט מקשר לפרופיל שלו באתר; הביקורת של ״הארץ״ על ״ריי גאן״ חסומה ומצוטטת לפי ההתראה. האיגרת של האקדמיה ללשון העברית נשארה לקריאה שלך."
+ },
+ "trendsRange": {
+  "from": "2026-12-12",
+  "to": "2026-12-19"
+ },
+ "trends": {
+  "top": [
+   {
+    "e": "🏆",
+    "d": "2026-12-15",
+    "q": "Oscar shortlists 2027 animated short",
+    "t": {
+     "en": "The Oscar shortlists drop",
+     "he": "רשימות האוסקר המקדימות פורסמו"
+    },
+    "sig": {
+     "en": "12 categories at once; ‘Wildwood’ on four lists, 15 animated shorts from 99 qualifiers",
+     "he": "12 קטגוריות בבת אחת; ״Wildwood״ בארבע רשימות, 15 סרטים קצרים מתוך 99"
+    },
+    "b": {
+     "en": "The Academy’s first cut for the 99th Oscars put animated films in four categories. Nominations follow on January 21.",
+     "he": "הסינון הראשון של האקדמיה לטקס ה־99 הכניס סרטי אנימציה לארבע קטגוריות. המועמדויות יוכרזו ב־21 בינואר."
+    },
+    "src": {
+     "url": "https://www.cartoonbrew.com/awards/2027-oscars-shortlists-wildwood-animation-vfx-270638.html",
+     "name": "Cartoon Brew"
+    },
+    "item": "oscars-shortlists-wildwood"
+   },
+   {
+    "e": "🎚️",
+    "d": "2026-12-16",
+    "q": "Adobe Photoshop disable generative AI",
+    "t": {
+     "en": "Adobe adds an off switch for generative AI",
+     "he": "אדובי מוסיפה מתג כיבוי ל־AI גנרטיבי"
+    },
+    "sig": {
+     "en": "A direct response to artist backlash; other Creative Cloud apps to follow next year",
+     "he": "תגובה ישירה למחאת האמנים; שאר אפליקציות Creative Cloud יקבלו את זה בשנה הבאה"
+    },
+    "b": {
+     "en": "Photoshop and Lightroom users can now untick ‘Enable generative AI features’ to turn off Generative Fill, Remove and Expand. Machine-learning tools like Select Subject stay on.",
+     "he": "משתמשי פוטושופ ולייטרום יכולים לבטל את ״Enable generative AI features״ ולכבות את Generative Fill, Remove ו־Expand. כלים כמו Select Subject נשארים פעילים."
+    },
+    "src": {
+     "url": "https://gizmodo.com/adobe-is-giving-artists-an-off-switch-for-its-ai-obsession-2000853477",
+     "name": "Gizmodo"
+    }
+   },
+   {
+    "e": "💶",
+    "d": "2026-12-15",
+    "q": "euro banknote redesign rivers and birds",
+    "t": {
+     "en": "The euro gets its first full redesign",
+     "he": "האירו מקבל עיצוב מחדש ראשון"
+    },
+    "sig": {
+     "en": "Picked after two public surveys with more than 10 million responses",
+     "he": "נבחר אחרי שני סקרי ציבור עם יותר מ־10 מיליון תשובות"
+    },
+    "b": {
+     "en": "German studio Atelier Goppel-Toperngpong’s ‘rivers and birds’ notes pair European birds with EU institutional buildings. The designers stressed they used no AI; circulation is expected in the early 2030s.",
+     "he": "השטרות של הסטודיו הגרמני Atelier Goppel-Toperngpong, ״נהרות וציפורים״, מצמידים ציפורים אירופיות למבני מוסדות האיחוד. המעצבים הדגישו שלא השתמשו ב־AI; השטרות צפויים להיכנס למחזור בתחילת שנות ה־30."
+    },
+    "src": {
+     "url": "https://www.dezeen.com/2026/12/15/euro-banknote-redesign/",
+     "name": "Dezeen"
+    }
+   },
+   {
+    "e": "🔫",
+    "d": "2026-12-18",
+    "q": "Ray Gunn Netflix Brad Bird",
+    "t": {
+     "en": "‘Ray Gunn’ hits Netflix",
+     "he": "״ריי גאן״ עולה לנטפליקס"
+    },
+    "sig": {
+     "en": "Streaming from Dec 18 after a limited cinema run; a 4.1/5 review on Channel 14",
+     "he": "בנטפליקס מ־18 בדצמבר אחרי הקרנה מוגבלת; ביקורת של 4.1 מתוך 5 בערוץ 14"
+    },
+    "b": {
+     "en": "Brad Bird’s 30-years-in-the-making noir is the season’s big adult-animation test. Israeli critics so far are enthusiastic.",
+     "he": "הנואר של בראד בירד, 30 שנה בעבודה, הוא המבחן הגדול של אנימציה למבוגרים העונה. המבקרים בארץ בינתיים נלהבים."
+    },
+    "src": {
+     "url": "https://13tv.co.il/item/entertainment/cinema/geeu8-905515356/",
+     "name": "Reshet 13"
+    },
+    "watch": "https://www.youtube.com/watch?v=VL-xjzQFWsY",
+    "item": "ray-gunn-netflix-israel-reviews"
+   },
+   {
+    "e": "🏰",
+    "d": "2026-12-18",
+    "q": "Powerhouse Animation Hamlet trailer",
+    "t": {
+     "en": "A hand-drawn ‘Hamlet’ from the ‘Castlevania’ studio",
+     "he": "״המלט״ מצויר ביד מהסטודיו של ״קסטלווניה״"
+    },
+    "sig": {
+     "en": "First trailer for a roughly 30-year passion project",
+     "he": "טריילר ראשון לפרויקט חלומות של כ־30 שנה"
+    },
+    "b": {
+     "en": "Powerhouse is making the feature fully in-house, co-directed by Brad Graeber and Sam Deats. No release date yet.",
+     "he": "Powerhouse מפיקה את הסרט כולו בבית, בבימוי בראד גרייבר וסם דיטס. עדיין אין תאריך יציאה."
+    },
+    "src": {
+     "url": "https://www.cartoonbrew.com/feature-film/powerhouse-animation-hamlet-animated-feature-trailer-270829.html",
+     "name": "Cartoon Brew"
+    },
+    "watch": "https://www.youtube.com/watch?v=Cls-wB8-6rE",
+    "item": "hamlet-powerhouse-trailer"
+   }
+  ],
+  "watch": [
+   {
+    "e": "🎅",
+    "d": "2026-12-18",
+    "q": "In the Heat Sam Chou animated short",
+    "t": {
+     "en": "Santa as a murder suspect: ‘In the Heat’ is free online",
+     "he": "סנטה כחשוד ברצח: ״In the Heat״ זמין בחינם"
+    },
+    "sig": {
+     "en": "A Christmas horror short that won best short and best animation at Vancouver Short Film Festival 2024",
+     "he": "סרט אימה חגיגי קצר שזכה בפרסי הסרט הקצר והאנימציה בפסטיבל ונקובר 2024"
+    },
+    "b": {
+     "en": "Sam Chou’s 2D short adapts a 2008 Anna Starobinets story steeped in Slavic folklore. It premiered at Annecy in 2023.",
+     "he": "הסרט המצויר של סם צ׳או מעבד סיפור של אנה סטרובינץ מ־2008, ספוג בפולקלור סלאבי. הבכורה הייתה באנסי ב־2023."
+    },
+    "src": {
+     "url": "https://www.cartoonbrew.com/cartoon-brew-pick/in-the-heat-sam-chou-animated-christmas-horror-short-270847.html",
+     "name": "Cartoon Brew"
+    },
+    "watch": "https://www.youtube.com/watch?v=yUMbXHvOoGY"
+   },
+   {
+    "e": "🐹",
+    "d": "2026-12-15",
+    "q": "Chiikawa the Movie GKIDS",
+    "t": {
+     "en": "‘Chiikawa the Movie’ heads to US cinemas",
+     "he": "״צ׳יקאווה: הסרט״ בדרך לבתי הקולנוע בארה״ב"
+    },
+    "sig": {
+     "en": "Japan’s top film of 2026: 13.39m tickets and ¥19.54bn ($121m)",
+     "he": "הסרט המצליח ביותר ביפן ב־2026: 13.39 מיליון כרטיסים ו־19.54 מיליארד ין (121 מיליון דולר)"
+    },
+    "b": {
+     "en": "GKIDS opens it in the US and Canada on April 9, 2027, with Anime Limited in the UK and Ireland the same day. It began as Nagano’s Twitter manga.",
+     "he": "GKIDS תפיץ אותו בארה״ב ובקנדה ב־9 באפריל 2027, ו־Anime Limited בבריטניה ובאירלנד באותו יום. הכול התחיל כמנגה בטוויטר של נאגאנו."
+    },
+    "src": {
+     "url": "https://www.cartoonbrew.com/distribution/chiikawa-the-movie-gkids-us-release-date-270604.html",
+     "name": "Cartoon Brew"
+    },
+    "watch": "https://www.youtube.com/watch?v=W_NVKr9aSTk"
+   },
+   {
+    "e": "🖊️",
+    "d": "2026-12-14",
+    "q": "Orphan Gods Anca Damian trailer",
+    "t": {
+     "en": "‘Orphan Gods’ trailer: porcelain kids, ballpoint lines",
+     "he": "טריילר ״Orphan Gods״: ילדים מפורצלן וקווי עט כדורי"
+    },
+    "sig": {
+     "en": "Exclusive first look at Aparte Films’ Romanian YA sci-fi feature",
+     "he": "הצצה ראשונה בלעדית לסרט המדע הבדיוני הרומני לנוער של Aparte Films"
+    },
+    "b": {
+     "en": "Dan Panaitescu’s debut, produced by Anca Damian, follows a boy with a device that rewrites fate. It is also pitching at Cartoon Movie 2027.",
+     "he": "סרט הבכורה של דן פנאיטסקו, בהפקת אנקה דמיאן, עוקב אחרי ילד עם מכשיר שכותב גורלות מחדש. הוא מוצג גם ב־Cartoon Movie‏ 2027."
+    },
+    "src": {
+     "url": "https://www.cartoonbrew.com/feature-film/anca-damian-orphan-gods-dan-panaitescu-270527.html",
+     "name": "Cartoon Brew"
+    },
+    "watch": "https://vimeo.com/1222916834/c7aa6ae065"
+   },
+   {
+    "e": "🧟",
+    "d": "2026-12-12",
+    "q": "Resident Evil Fragments anime anthology",
+    "t": {
+     "en": "‘Resident Evil Fragments’: nine studios, nine episodes",
+     "he": "״Resident Evil Fragments״: תשעה סטודיואים, תשעה פרקים"
+    },
+    "sig": {
+     "en": "MAPPA, Wit, Sun Creature, Platige and ShadowMachine each take an episode",
+     "he": "MAPPA‏, Wit‏, Sun Creature‏, Platige ו־ShadowMachine לוקחים כל אחד פרק"
+    },
+    "b": {
+     "en": "Capcom’s anthology fills gaps between the games, from RE0 to Village. The first three episodes arrive March 19, 2027.",
+     "he": "האנתולוגיה של קפקום ממלאת פערים בין המשחקים, מ־RE0 ועד Village. שלושת הפרקים הראשונים יגיעו ב־19 במרץ 2027."
+    },
+    "src": {
+     "url": "https://www.cbr.com/resident-evil-fragments-anime-mappa/",
+     "name": "CBR"
+    }
+   },
+   {
+    "e": "🧜",
+    "d": "2026-12-15",
+    "q": "Gigi Cynthia Calvi animated short",
+    "t": {
+     "en": "César-nominated ‘Gigi’ is free to watch",
+     "he": "״ג׳יג׳י״, המועמד לסזאר, זמין בחינם"
+    },
+    "sig": {
+     "en": "Grand Jury Prize for shorts at Animation Is Film 2025",
+     "he": "פרס חבר השופטים לסרט קצר ב־Animation Is Film‏ 2025"
+    },
+    "b": {
+     "en": "Cynthia Calvi tells her friend’s transition story as a little-mermaid fairy tale. It’s on Bang Bang’s YouTube channel.",
+     "he": "סינתיה קלווי מספרת את סיפור המעבר של חברתה כאגדת בת־ים קטנה. הסרט בערוץ היוטיוב של Bang Bang."
+    },
+    "src": {
+     "url": "https://www.cartoonbrew.com/cartoon-brew-pick/gigi-cynhtia-calvi-free-to-watch-270595.html",
+     "name": "Cartoon Brew"
+    },
+    "watch": "https://www.youtube.com/watch?v=ADlhuGT98wU",
+    "item": "gigi-cynthia-calvi-free"
+   }
+  ],
+  "animation": [
+   {
+    "e": "📉",
+    "d": "2026-12-13",
+    "q": "Hexed box office third weekend",
+    "t": {
+     "en": "‘Hexed’ keeps sliding",
+     "he": "״Hexed״ ממשיך לרדת"
+    },
+    "sig": {
+     "en": "$4.5m in its third US weekend after a 64% second-week drop; $108m worldwide",
+     "he": "4.5 מיליון דולר בסוף השבוע השלישי בארה״ב אחרי צניחה של 64%; 108 מיליון ברחבי העולם"
+    },
+    "b": {
+     "en": "Disney’s original feature is tracking as another animated misfire, with $47.8m domestic. Avengers and Dune arrived the following weekend.",
+     "he": "הסרט המקורי של דיסני נראה כמו עוד פספוס אנימציה, עם 47.8 מיליון דולר בארה״ב. בסוף השבוע הבא נחתו ״הנוקמים״ ו״חולית״."
+    },
+    "src": {
+     "url": "https://wdwnt.com/2026/12/disney-and-warner-bros-poised-for-historic-box-office-weekend-as-avengers-doomsday-and-dune-part-three-hit-theaters/",
+     "name": "WDW News Today"
+    }
+   },
+   {
+    "e": "🪟",
+    "d": "2026-12-17",
+    "q": "Makoto Shinkai Window Between Us",
+    "t": {
+     "en": "Makoto Shinkai announces ‘Window Between Us’",
+     "he": "מקוטו שינקאי מכריז על ״Window Between Us״"
+    },
+    "sig": {
+     "en": "His first new feature since ‘Suzume’ (over $300m worldwide), out in Japan in 2027",
+     "he": "הסרט החדש הראשון שלו מאז ״סוזומה״ (מעל 300 מיליון דולר), ביפן ב־2027"
+    },
+    "b": {
+     "en": "A sci-fi turn: a girl living 200 million km from home with her father. CoMix Wave produces; Crunchyroll and Sony handle most international rights.",
+     "he": "פנייה למדע בדיוני: נערה שחיה עם אביה במרחק 200 מיליון ק״מ מהבית. CoMix Wave מפיקים; קראנצ׳ירול וסוני מחזיקים ברוב הזכויות הבינלאומיות."
+    },
+    "src": {
+     "url": "https://www.cartoonbrew.com/feature-film/makoto-shinkai-window-between-us-2027-270778.html",
+     "name": "Cartoon Brew"
+    }
+   },
+   {
+    "e": "🇪🇸",
+    "d": "2026-12-15",
+    "q": "Goya Awards 2027 animation nominations",
+    "t": {
+     "en": "Spain’s Goya animation nominees",
+     "he": "המועמדים לפרסי גויה באנימציה"
+    },
+    "sig": {
+     "en": "Annecy winner ‘The Violinist’ and Oscar-shortlisted ‘The Quinta’s Ghost’ lead",
+     "he": "״הכנר״, זוכה אנסי, ו״The Quinta’s Ghost״ מהרשימה המקדימה לאוסקר מובילים"
+    },
+    "b": {
+     "en": "Five features and five shorts are up; ‘Because Today Is Saturday’ is nominated here and shortlisted for the Oscar. The ceremony is February 6 in Pamplona.",
+     "he": "חמישה סרטים ארוכים וחמישה קצרים מועמדים; ״Because Today Is Saturday״ מועמד כאן וגם ברשימה המקדימה לאוסקר. הטקס ב־6 בפברואר בפמפלונה."
+    },
+    "src": {
+     "url": "https://www.cartoonbrew.com/awards/goya-award-nominations-2027-270584.html",
+     "name": "Cartoon Brew"
+    }
+   },
+   {
+    "e": "🗳️",
+    "d": "2026-12-13",
+    "q": "Chris Robinson Oscar animated short picks",
+    "t": {
+     "en": "Chris Robinson’s alternative Oscar ballot",
+     "he": "פתק ההצבעה האלטרנטיבי של כריס רובינסון"
+    },
+    "sig": {
+     "en": "Six shorts he’d put before voters, from Georgia to Taiwan",
+     "he": "שישה סרטים קצרים שהיה מציג למצביעים, מגאורגיה ועד טייוואן"
+    },
+    "b": {
+     "en": "Ottawa’s festival director picks films that stay with him – including Hertzfeldt’s ‘Paper Trail’ and Elizabeth Hobbs’ Mansfield adaptation.",
+     "he": "מנהל פסטיבל אוטווה בוחר סרטים שנשארים איתו – כולל ״Paper Trail״ של הרצפלדט והעיבוד של אליזבת הובס למנספילד."
+    },
+    "src": {
+     "url": "https://www.animationmagazine.net/2026/12/not-your-average-oscar-season-animation-picks/",
+     "name": "Animation Magazine"
+    }
+   },
+   {
+    "e": "🎈",
+    "d": "2026-12-12",
+    "q": "Up house balloons California",
+    "t": {
+     "en": "The ‘Up’ house actually flew",
+     "he": "הבית מ״למעלה״ באמת עף"
+    },
+    "sig": {
+     "en": "609 helium balloons, about 8 hours aloft and roughly 132 km",
+     "he": "609 בלוני הליום, כשמונה שעות באוויר וכ־132 ק״מ"
+    },
+    "b": {
+     "en": "Michelle Khare’s ‘Challenge Accepted’ team recreated Pixar’s floating house over Riverside County. The record attempt ended early.",
+     "he": "הצוות של מישל קארה, ״Challenge Accepted״, שחזר את הבית המעופף של פיקסאר מעל מחוז ריברסייד. ניסיון השיא הסתיים מוקדם."
+    },
+    "src": {
+     "url": "https://www.ynet.co.il/news/article/s1mn4zixql",
+     "name": "ynet"
+    }
+   }
+  ],
+  "design": [
+   {
+    "e": "🪱",
+    "d": "2026-12-18",
+    "q": "Etihad Rail Dune sandworm train",
+    "t": {
+     "en": "A passenger train dressed as a Dune sandworm",
+     "he": "רכבת נוסעים בתחפושת של תולעת חול מ״חולית״"
+    },
+    "sig": {
+     "en": "30 people, a week of vinyl and a 70-hour styrofoam head",
+     "he": "30 איש, שבוע של ויניל וראש קלקר שלקח 70 שעות"
+    },
+    "b": {
+     "en": "Etihad Rail wrapped four carriages for ‘Dune: Part Three’ on its UAE desert route. The head is on show in Abu Dhabi until January 10.",
+     "he": "Etihad Rail עטפה ארבעה קרונות לכבוד ״חולית: חלק שלישי״ בקו המדברי באמירויות. הראש מוצג באבו דאבי עד 10 בינואר."
+    },
+    "src": {
+     "url": "https://www.dezeen.com/2026/12/18/etihad-rail-train-dune-sandworm/",
+     "name": "Dezeen"
+    }
+   },
+   {
+    "e": "🪑",
+    "d": "2026-12-17",
+    "q": "Dezeen best designs of 2026",
+    "t": {
+     "en": "Dezeen’s best designs of 2026",
+     "he": "העיצובים הטובים של 2026 לפי Dezeen"
+    },
+    "sig": {
+     "en": "11 picks, from an IKEA easy chair to Issey Miyake’s paper log",
+     "he": "11 בחירות, מכורסת IKEA ועד בול העץ מנייר של איסיי מיאקה"
+    },
+    "b": {
+     "en": "Also on the list: Lego’s Sagrada Família, a self-repairing dress, Sabine Marcelis’ ‘Roll’ rug-sofa and Jaguar’s Type 01.",
+     "he": "עוד ברשימה: הסגרדה פמיליה של לגו, שמלה שמתקנת את עצמה, השטיח־ספה ״Roll״ של סבין מרסליס וה־Type 01 של יגואר."
+    },
+    "src": {
+     "url": "https://www.dezeen.com/2026/12/17/best-designs-2026-review/",
+     "name": "Dezeen"
+    }
+   },
+   {
+    "e": "📱",
+    "d": "2026-12-15",
+    "q": "John Ternus Apple CEO Dezeen interview",
+    "t": {
+     "en": "Apple’s new CEO: ‘no end in sight for iPhone’",
+     "he": "מנכ״ל אפל החדש: ״אין סוף באופק לאייפון״"
+    },
+    "sig": {
+     "en": "John Ternus’ first design interview, with Dezeen",
+     "he": "הראיון הראשון של ג׳ון טרנוס על עיצוב, ל־Dezeen"
+    },
+    "b": {
+     "en": "The first product engineer to lead Apple calls the foldable iPhone Duo ‘the biggest transformation’ the phone has seen and says AI is a tool for creatives, not a new device.",
+     "he": "מהנדס המוצר הראשון שעומד בראש אפל מכנה את האייפון המתקפל Duo ״השינוי הגדול ביותר״ שעבר הטלפון, ואומר ש־AI הוא כלי ליוצרים ולא מכשיר חדש."
+    },
+    "src": {
+     "url": "https://www.dezeen.com/2026/12/15/no-end-in-sight-for-iphone-apple-ceo-dezeen-exclusive-interview/",
+     "name": "Dezeen"
+    }
+   },
+   {
+    "e": "📚",
+    "d": "2026-12-17",
+    "q": "Karyn Olivier banned books staircase Philadelphia",
+    "t": {
+     "en": "A staircase built from 3,500 books",
+     "he": "גרם מדרגות בנוי מ־3,500 ספרים"
+    },
+    "sig": {
+     "en": "Banned books on the first four steps; on view until April 8, 2027",
+     "he": "ספרים אסורים בארבע המדרגות הראשונות; מוצג עד 8 באפריל 2027"
+    },
+    "b": {
+     "en": "Karyn Olivier’s ‘Sit With It’ fills the Free Library of Philadelphia’s lobby, with lines from banned books projected nearby.",
+     "he": "״Sit With It״ של קארין אוליבייה ממלא את הלובי של הספרייה הציבורית בפילדלפיה, ושורות מספרים אסורים מוקרנות לידו."
+    },
+    "src": {
+     "url": "https://www.dezeen.com/2026/12/17/karyn-olivier-banned-book-staircase-philadelphia/",
+     "name": "Dezeen"
+    }
+   },
+   {
+    "e": "✍️",
+    "d": "2026-12-14",
+    "q": "It's Nice That review of the year 2026",
+    "t": {
+     "en": "It’s Nice That’s readers crown lettering",
+     "he": "קוראי It’s Nice That מכתירים את הכתב היד"
+    },
+    "sig": {
+     "en": "Top 25 lists voted by readers across graphic design, branding, illustration and moving image",
+     "he": "רשימות 25 המובילים לפי הקוראים בעיצוב גרפי, מיתוג, איור ותמונה נעה"
+    },
+    "b": {
+     "en": "Film titles, football typefaces and hand-drawn work dominated; Tinder’s and KFC’s rebrands led branding.",
+     "he": "כותרות סרטים, פונטים של כדורגל ועבודת יד שלטו; המיתוגים מחדש של טינדר ו־KFC הובילו את המיתוג."
+    },
+    "src": {
+     "url": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-graphic-design-141226",
+     "name": "It’s Nice That"
+    },
+    "item": "roty-graphic-design-branding"
+   }
+  ],
+  "motion": [
+   {
+    "e": "📱",
+    "d": "2026-12-17",
+    "q": "TikTok EU fine infinite scroll",
+    "t": {
+     "en": "The EU orders TikTok to switch off infinite scroll",
+     "he": "האיחוד האירופי מורה לטיקטוק לכבות את הגלילה האינסופית"
+    },
+    "sig": {
+     "en": "€1.91bn – the largest Digital Services Act fine so far",
+     "he": "1.91 מיליארד אירו – הקנס הגדול ביותר עד היום לפי חוק השירותים הדיגיטליים"
+    },
+    "b": {
+     "en": "Regulators now target interaction patterns themselves, not just content. TikTok will appeal.",
+     "he": "הרגולטורים מכוונים עכשיו לדפוסי האינטראקציה עצמם, לא רק לתוכן. טיקטוק תערער."
+    },
+    "src": {
+     "url": "https://www.cartoonbrew.com/law/tiktok-2-billion-fine-european-union-digital-services-act-270796.html",
+     "name": "Cartoon Brew"
+    },
+    "item": "tiktok-addictive-design-fine"
+   },
+   {
+    "e": "🦾",
+    "d": "2026-12-16",
+    "q": "Volvox Labs Astral Twin OFFF",
+    "t": {
+     "en": "Robot arms that draw on a screen",
+     "he": "זרועות רובוטיות שמציירות על מסך"
+    },
+    "sig": {
+     "en": "Four industrial arms, one LED column, TouchDesigner in real time",
+     "he": "ארבע זרועות תעשייתיות, עמוד לדים אחד, TouchDesigner בזמן אמת"
+    },
+    "b": {
+     "en": "Volvox Labs’ ‘Astral Twin’ turns tracked tool tips into a particle field that remembers each mark.",
+     "he": "״Astral Twin״ של Volvox Labs הופך את מיקום קצות הכלים לשדה חלקיקים שזוכר כל סימן."
+    },
+    "src": {
+     "url": "https://motionographer.com/2026/12/16/what-the-screen-remembers-volvox-labs-at-offf-barcelona-2026/",
+     "name": "Motionographer"
+    },
+    "item": "volvox-astral-twin-offf"
+   },
+   {
+    "e": "🎀",
+    "d": "2026-12-14",
+    "q": "1984 London ICRC Humanity in War",
+    "t": {
+     "en": "A fraying ribbon for the Red Cross",
+     "he": "סרט נפרם לצלב האדום"
+    },
+    "sig": {
+     "en": "One 3D element threaded through 80 years of archive footage",
+     "he": "אלמנט תלת־ממדי אחד דרך 80 שנות צילומי ארכיון"
+    },
+    "b": {
+     "en": "Christopher Jarrett’s film for the ICRC made Motionographer’s quickies this week.",
+     "he": "הסרט של כריסטופר ג׳ארט לצלב האדום נכנס השבוע לנבחרת הקצרים של Motionographer."
+    },
+    "src": {
+     "url": "https://motionographer.com/quickie/1984-london-humanity-in-war/",
+     "name": "Motionographer"
+    },
+    "watch": "https://vimeo.com/1205459795",
+    "item": "icrc-humanity-in-war-1984"
+   },
+   {
+    "e": "🤖",
+    "d": "2026-12-18",
+    "q": "Beeble Agents AI VFX compositing",
+    "t": {
+     "en": "Beeble launches AI agents for VFX and compositing",
+     "he": "Beeble משיקה סוכני AI לאפקטים ולקומפוזיטינג"
+    },
+    "sig": {
+     "en": "Text prompts drive relighting, cleanup and reframing across a pipeline",
+     "he": "פרומפטים מפעילים תאורה מחדש, ניקוי ושינוי מסגור לאורך הצינור"
+    },
+    "b": {
+     "en": "Beeble Agents sit on its SwitchLight, SwitchFill and SwitchFrame models and work alongside Premiere, Resolve, Nuke and Blender. It’s in beta.",
+     "he": "Beeble Agents יושבים על המודלים SwitchLight‏, SwitchFill ו־SwitchFrame ועובדים לצד פרימייר, Resolve‏, Nuke ובלנדר. בבטא."
+    },
+    "src": {
+     "url": "https://gen-ai.news/stories/more-ai-agent-pipelines-are-emerging-as-beeble-introduces-new-ai-native-environm-2910e7",
+     "name": "gen-ai.news (via No Film School)"
+    }
+   },
+   {
+    "e": "🐱",
+    "d": "2026-12-18",
+    "q": "Lilo and Scratch Disney short hand-drawn CG",
+    "t": {
+     "en": "Disney’s ‘Lilo & Scratch’ mixes hand-drawn and CG shot by shot",
+     "he": "״לילו וסקראץ׳״ של דיסני משלב ציור יד ו־CG שוט אחר שוט"
+    },
+    "sig": {
+     "en": "Disney Animation’s first theatrical short in five years, playing before ‘Hexed’",
+     "he": "הסרט הקצר הראשון של דיסני אנימציה לקולנוע מזה חמש שנים, לפני ״Hexed״"
+    },
+    "b": {
+     "en": "Stitch is CG, the kitten Scratch is hand-drawn and the backgrounds are watercolour – about a quarter reused from the 2002 film.",
+     "he": "סטיץ׳ ב־CG, החתלתול סקראץ׳ מצויר ביד והרקעים בצבעי מים – כרבע מהם מהסרט מ־2002."
+    },
+    "src": {
+     "url": "https://www.cartoonbrew.com/shorts/lilo-scratch-malcon-pierce-interview-2d-cg-pipeline-270830.html",
+     "name": "Cartoon Brew"
+    }
+   }
+  ],
+  "ai": [
+   {
+    "e": "🥋",
+    "d": "2026-12-16",
+    "q": "ByteDance Seedance licensed film properties Jet Li",
+    "t": {
+     "en": "ByteDance starts renting movie IP by the second",
+     "he": "ByteDance מתחילה להשכיר קניין קולנועי לפי שנייה"
+    },
+    "sig": {
+     "en": "Nearly 100 licensed properties in Seedance; Jet Li fought his younger selves in a demo",
+     "he": "כמעט 100 נכסים ברישיון ב־Seedance; ג׳ט לי נלחם בגרסאות הצעירות של עצמו בהדגמה"
+    },
+    "b": {
+     "en": "Users pay per second per licensed character, and rights holders can review ad footage frame by frame. The catalogue is mostly Asian films.",
+     "he": "המשתמשים משלמים לפי שנייה לכל דמות ברישיון, ובעלי הזכויות יכולים לבדוק פרסומות פריים אחר פריים. הקטלוג ברובו סרטים אסייתיים."
+    },
+    "src": {
+     "url": "https://digitaltrends.com/computing/bytedance-wants-you-to-rent-movie-stars-by-the-second-for-your-ai-generated-films",
+     "name": "Digital Trends"
+    }
+   },
+   {
+    "e": "🎬",
+    "d": "2026-12-15",
+    "q": "Kling 4.5 Preview 45-second video",
+    "t": {
+     "en": "Kling 4.5 makes 45-second clips in one pass",
+     "he": "Kling 4.5 מייצר קליפים של 45 שניות בהרצה אחת"
+    },
+    "sig": {
+     "en": "Up from stitched segments; adds lip-synced dialogue, music and effects",
+     "he": "בלי חיבור קטעים; כולל דיאלוג מסונכרן, מוזיקה ואפקטים"
+    },
+    "b": {
+     "en": "Kuaishou’s preview model generates 3–45 second videos with sound in dozens of languages.",
+     "he": "מודל התצוגה המקדימה של Kuaishou מייצר סרטונים של 3–45 שניות עם סאונד בעשרות שפות."
+    },
+    "src": {
+     "url": "https://gen-ai.news/stories/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-p-889a18",
+     "name": "gen-ai.news (via The Decoder)"
+    }
+   },
+   {
+    "e": "✏️",
+    "d": "2026-12-16",
+    "q": "Meta Muse Video 2 sketch to video",
+    "t": {
+     "en": "Meta’s Muse Video 2 turns sketches into 30-second films",
+     "he": "Muse Video 2 של מטא הופך סקיצות לסרטונים של 30 שניות"
+    },
+    "sig": {
+     "en": "$2.40 per 30-second clip; Meta claims the top benchmark score",
+     "he": "2.40 דולר לקליפ של 30 שניות; מטא טוענת למקום ראשון במדדים"
+    },
+    "b": {
+     "en": "It animates a still, a hand-drawn sketch or rough CG with dialogue, music and effects – squarely aimed at animatics and previs.",
+     "he": "הוא מנפיש תמונה, סקיצה מצוירת או CG גס עם דיאלוג, מוזיקה ואפקטים – בדיוק בשטח של אנימטיקים ופריוויז."
+    },
+    "src": {
+     "url": "https://gen-ai.news/stories/meta-s-muse-video-2-overtakes-google-as-the-highest-scoring-ai-video-model-globa-3b12cc",
+     "name": "gen-ai.news (via VentureBeat)"
+    }
+   },
+   {
+    "e": "🫠",
+    "d": "2026-12-17",
+    "q": "Avengers Doomsday AI slop aesthetic",
+    "t": {
+     "en": "When blockbusters start to look like AI slop",
+     "he": "כשסרטי ענק מתחילים להיראות כמו זבל AI"
+    },
+    "sig": {
+     "en": "404 Media on leaked ‘Avengers: Doomsday’ visuals",
+     "he": "404 Media על תמונות שדלפו מ״הנוקמים: יום הדין״"
+    },
+    "b": {
+     "en": "The piece makes no claim AI was used – its point is that the generic AI look now taints any work that resembles it.",
+     "he": "הכתבה לא טוענת שנעשה שימוש ב־AI – הטענה היא שהמראה הגנרי של AI מכתים עכשיו כל עבודה שדומה לו."
+    },
+    "src": {
+     "url": "https://gen-ai.news/stories/avengers-doomsday-aesthetic-feels-like-ai-slop-b7e7d3",
+     "name": "gen-ai.news (via 404 Media)"
+    }
+   },
+   {
+    "e": "🧩",
+    "d": "2026-12-14",
+    "q": "Plnty AI tool designers Yam Ben Adiva",
+    "t": {
+     "en": "An Israeli AI tool for designers who hate chatbots",
+     "he": "כלי AI ישראלי למעצבים ששונאים צ׳טבוטים"
+    },
+    "sig": {
+     "en": "Portfolio’s profile of Yam Ben Adiva and Hezi Yaakov’s Plnty",
+     "he": "הפרופיל של פורטפוליו על Plnty של ים בן אדיבה וחזי יעקב"
+    },
+    "b": {
+     "en": "Agents work on a visual board in parallel branches, and the designer keeps the final call.",
+     "he": "סוכנים עובדים על לוח ויזואלי בענפים מקבילים, והמעצב נשאר עם ההחלטה האחרונה."
+    },
+    "src": {
+     "url": "https://www.prtfl.co.il/archives/279885",
+     "name": "Portfolio"
+    },
+    "item": "plnty-yam-ben-adiva"
+   }
+  ],
+  "career": [
+   {
+    "e": "🎮",
+    "d": "2026-12-16",
+    "q": "PIF Savvy Entertainment Electronic Arts",
+    "t": {
+     "en": "Saudi PIF folds EA into Savvy Entertainment",
+     "he": "הקרן הסעודית מקפלת את EA לתוך Savvy Entertainment"
+    },
+    "sig": {
+     "en": "Four months after the $55bn takeover; EA cut about 400 jobs in October",
+     "he": "ארבעה חודשים אחרי הרכישה ב־55 מיליארד דולר; EA פיטרה כ־400 עובדים באוקטובר"
+    },
+    "b": {
+     "en": "EA joins Scopely and ESL FACEIT under one roof, more consolidation in a games industry already hit by layoffs.",
+     "he": "EA מצטרפת ל־Scopely ול־ESL FACEIT תחת קורת גג אחת, עוד ריכוזיות בתעשיית משחקים שכבר ספגה פיטורים."
+    },
+    "src": {
+     "url": "https://www.cartoonbrew.com/business/saudi-arabia-pif-electronic-arts-savvy-entertainment-270735.html",
+     "name": "Cartoon Brew"
+    }
+   },
+   {
+    "e": "🌊",
+    "d": "2026-12-14",
+    "q": "Black Sea Animation Workshop",
+    "t": {
+     "en": "The Black Sea lab sends five shorts to Annecy",
+     "he": "מעבדת הים השחור שולחת חמישה סרטים קצרים לאנסי"
+    },
+    "sig": {
+     "en": "Eleven projects from seven countries, mentored in Istanbul",
+     "he": "11 פרויקטים משבע מדינות, בהנחיה באיסטנבול"
+    },
+    "b": {
+     "en": "A regional pipeline from pitch to Mifa, with residencies in France as prizes.",
+     "he": "צינור אזורי מפיצ׳ ועד Mifa, עם רזידנסים בצרפת כפרסים."
+    },
+    "src": {
+     "url": "https://www.cartoonbrew.com/events/black-sea-animation-workshop-269819.html",
+     "name": "Cartoon Brew"
+    },
+    "item": "black-sea-animation-workshop"
+   },
+   {
+    "e": "🚨",
+    "d": "2026-12-16",
+    "q": "Chris Robinson animation festivals Ukraine",
+    "t": {
+     "en": "Running animation festivals under air-raid sirens",
+     "he": "לנהל פסטיבלי אנימציה תחת אזעקות"
+    },
+    "sig": {
+     "en": "Linoleum in Kyiv and the new Dnipranima kept going through blackouts",
+     "he": "לינוליאום בקייב ו־Dnipranima החדש המשיכו גם בהפסקות חשמל"
+    },
+    "b": {
+     "en": "Chris Robinson’s diary is a reminder of how much festivals depend on a few stubborn people.",
+     "he": "היומן של כריס רובינסון מזכיר עד כמה פסטיבלים תלויים בכמה אנשים עקשנים."
+    },
+    "src": {
+     "url": "https://www.cartoonbrew.com/festivals/chris-robinson-animation-festivals-wartime-ukraine-270736.html",
+     "name": "Cartoon Brew"
+    },
+    "item": "ukraine-animation-festivals-diary"
+   },
+   {
+    "e": "🏔️",
+    "d": "2026-12-15",
+    "q": "Sundance 2027 animated shorts",
+    "t": {
+     "en": "Sundance names its 10 animated shorts",
+     "he": "סאנדנס חושף את 10 סרטי האנימציה הקצרים שלו"
+    },
+    "sig": {
+     "en": "First lineup since the move to Boulder; one world premiere",
+     "he": "הליינאפ הראשון מאז המעבר לבולדר; בכורת עולם אחת"
+    },
+    "b": {
+     "en": "A who’s-who for 2027 festival-circuit careers, from Mantzaris to Kijek and Adamski.",
+     "he": "מי־ומי של הקריירות במסלול הפסטיבלים של 2027, ממנצאריס ועד קייק ואדמסקי."
+    },
+    "src": {
+     "url": "https://www.cartoonbrew.com/festivals/sundance-2027-animated-shorts-lineup-270600.html",
+     "name": "Cartoon Brew"
+    },
+    "item": "sundance-2027-animated-shorts"
+   },
+   {
+    "e": "🤝",
+    "d": "2026-12-15",
+    "q": "Cartoon Movie 2027 co-productions",
+    "t": {
+     "en": "Two-thirds of Europe’s next animated features are co-productions",
+     "he": "שני שלישים מסרטי האנימציה האירופיים הבאים הם הפקות משותפות"
+    },
+    "sig": {
+     "en": "67% international partnerships, up from 58%; submissions down nearly 30%",
+     "he": "67% שותפויות בינלאומיות, לעומת 58%; ירידה של כמעט 30% בהגשות"
+    },
+    "b": {
+     "en": "Cartoon Movie’s numbers show where funding and jobs are heading – and how tight the market has become.",
+     "he": "המספרים של Cartoon Movie מראים לאן הולכים המימון והעבודה – וכמה השוק התהדק."
+    },
+    "src": {
+     "url": "https://www.cartoonbrew.com/events/cartoon-movie-2027-lineup-werner-herzog-270572.html",
+     "name": "Cartoon Brew"
+    },
+    "item": "cartoon-movie-2027-lineup"
+   }
+  ],
+  "israel": [
+   {
+    "e": "🎈",
+    "d": "2026-12-17",
+    "q": "Saba Liron Topaz Oscar shortlist",
+    "t": {
+     "en": "An Israeli short on the Oscar shortlist",
+     "he": "סרט קצר ישראלי ברשימה המקדימה לאוסקר"
+    },
+    "sig": {
+     "en": "Liron Topaz’s ‘Saba’: 14,000 frames, one shot, free online to Jan 10",
+     "he": "״סבא״ של לירון טופז: 14,000 פריימים, שוט אחד, בחינם ברשת עד 10 בינואר"
+    },
+    "b": {
+     "en": "The DreamWorks veteran’s personal film about his grandfather is among the 15 animated shorts still in the race.",
+     "he": "הסרט האישי של ותיק דרימוורקס על סבו נמצא בין 15 סרטי האנימציה הקצרים שעדיין במרוץ."
+    },
+    "src": {
+     "url": "https://www.cartoonbrew.com/shorts/liron-topaz-oscar-shortlisted-saba-now-online-270775.html",
+     "name": "Cartoon Brew"
+    },
+    "watch": "https://www.youtube.com/watch?v=pW5RUqODq44",
+    "item": "saba-liron-topaz"
+   },
+   {
+    "e": "👔",
+    "d": "2026-12-13",
+    "q": "Mor Hemed suit Liran Avishar Ben-Horin",
+    "t": {
+     "en": "The swearing-in suit everyone talked about",
+     "he": "החליפה מטקס ההשבעה שכולם דיברו עליה"
+    },
+    "sig": {
+     "en": "Praise and mockery online for the Finance Minister’s printed suit",
+     "he": "שבחים ולעג ברשת לחליפה המודפסת של שרת האוצר"
+    },
+    "b": {
+     "en": "Portfolio tracked down designer Mor Hemed, who made only three of them.",
+     "he": "פורטפוליו איתר את המעצבת מור חמד, שייצרה רק שלוש כאלה."
+    },
+    "src": {
+     "url": "https://www.prtfl.co.il/archives/279873",
+     "name": "Portfolio"
+    },
+    "item": "mor-hemed-knesset-suit"
+   },
+   {
+    "e": "🏙️",
+    "d": "2026-12-12",
+    "q": "Avner Yashar architect dies",
+    "t": {
+     "en": "Architect Avner Yashar dies at 70",
+     "he": "האדריכל אבנר ישר הלך לעולמו בגיל 70"
+    },
+    "sig": {
+     "en": "‘The architect of Israel’s towers’, behind ToHa and Rothschild 1",
+     "he": "״אדריכל המגדלים של ישראל״, שתכנן את טוהא ואת רוטשילד 1"
+    },
+    "b": {
+     "en": "He led Yashar Architects, about 160 people, from 1997; ToHa won the 2021 CTBUH award for best tall office building.",
+     "he": "הוא עמד בראש ״ישר אדריכלים״, כ־160 עובדים, מ־1997; טוהא זכה ב־2021 בפרס CTBUH לבניין המשרדים הגבוה הטוב בעולם."
+    },
+    "src": {
+     "url": "https://www.prtfl.co.il/archives/279917",
+     "name": "Portfolio"
+    }
+   },
+   {
+    "e": "🏢",
+    "d": "2026-12-16",
+    "q": "Phoenix campus museum Hove new art",
+    "t": {
+     "en": "A corporate collection becomes a 16-floor museum",
+     "he": "אוסף תאגידי הופך למוזיאון בן 16 קומות"
+    },
+    "sig": {
+     "en": "Nearly half of the ‘Hove’ sale show reportedly sold",
+     "he": "לפי הדיווח כמעט חצי מתערוכת המכירה ״הווה״ נמכר"
+    },
+    "b": {
+     "en": "The Phoenix campus in Rishon LeZion shows about 800 works, by guided tour only.",
+     "he": "קמפוס הפניקס בראשון לציון מציג כ־800 עבודות, בסיורים מודרכים בלבד."
+    },
+    "src": {
+     "url": "https://www.prtfl.co.il/archives/279701",
+     "name": "Portfolio"
+    },
+    "item": "phoenix-campus-museum-hove"
+   },
+   {
+    "e": "⭐",
+    "d": "2026-12-15",
+    "q": "Ray Gunn review Channel 14",
+    "t": {
+     "en": "Israeli critics on ‘Ray Gunn’: 4.1 out of 5",
+     "he": "הביקורת בארץ על ״ריי גאן״: 4.1 מתוך 5"
+    },
+    "sig": {
+     "en": "Reviews in Channel 14, Reshet 13 and Haaretz in one week",
+     "he": "ביקורות בערוץ 14, ברשת 13 וב״הארץ״ בשבוע אחד"
+    },
+    "b": {
+     "en": "Channel 14 called it a throwback that respects its audience; Reshet 13 used it to revisit forgotten adult animation.",
+     "he": "ערוץ 14 קרא לו מחווה שמכבדת את הקהל; רשת 13 ניצלה אותו כדי לחזור לאנימציה למבוגרים שנשכחה."
+    },
+    "src": {
+     "url": "https://www.c14.co.il/article/2000319",
+     "name": "Channel 14"
+    },
+    "item": "ray-gunn-netflix-israel-reviews"
+   }
+  ]
+ },
+ "eventsRange": {
+  "from": "2026-12-20",
+  "to": "2026-12-26"
+ },
+ "events": [
+  {
+   "id": "ev-dmh-light-as-material",
+   "e": "💡",
+   "d": "2026-12-22",
+   "cat": {
+    "en": "Talks · Lighting design",
+    "he": "הרצאות · עיצוב תאורה"
+   },
+   "title": {
+    "en": "Light as Material: lecture evening at the Materials Library",
+    "he": "אור כחומר: ערב הרצאות בספריית החומרים"
+   },
+   "venue": {
+    "en": "Design Museum Holon",
+    "he": "מוזיאון העיצוב חולון"
+   },
+   "city": {
+    "en": "Holon",
+    "he": "חולון"
+   },
+   "addr": "Golda Meir 6",
+   "q": "Design Museum Holon, Golda Meir 6, Holon",
+   "b": {
+    "en": "Lighting designers Nir Meiri and Anna Zelsin and Davidson Institute curator Niv Nodelman on light as a design material – for spaces, fashion shows and exhibitions.",
+    "he": "מעצבי התאורה ניר מאירי ואנה זלסין ואוצר מכון דוידסון ניב נודלמן על אור כחומר עיצובי – לחללים, לתצוגות אופנה ולתערוכות."
+   },
+   "info": [
+    {
+     "en": "₪80, includes museum entry; the museum stays open until 21:30",
+     "he": "‏80 ₪, כולל כניסה למוזיאון; המוזיאון פתוח עד 21:30"
+    },
+    {
+     "en": "Start time not published on the event page; in Hebrew",
+     "he": "שעת ההתחלה לא פורסמה בעמוד האירוע; בעברית"
+    }
+   ],
+   "url": "https://www.dmh.org.il/exhibitions/%d7%90%d7%95%d7%a8-%d7%9b%d7%97%d7%95%d7%9e%d7%a8/",
+   "urlName": "dmh.org.il"
+  },
+  {
+   "id": "ev-bezalel-open-day",
+   "e": "🎓",
+   "d": "2026-12-22",
+   "time": "09:30",
+   "cat": {
+    "en": "Open day · Design school",
+    "he": "יום פתוח · לימודי עיצוב"
+   },
+   "title": {
+    "en": "Bezalel bachelor’s open day",
+    "he": "יום פתוח לתואר ראשון בבצלאל"
+   },
+   "venue": {
+    "en": "Bezalel Academy, Mandel Campus",
+    "he": "בצלאל, קמפוס מנדל"
+   },
+   "city": {
+    "en": "Jerusalem",
+    "he": "ירושלים"
+   },
+   "addr": "1 Zmora St",
+   "q": "Bezalel Academy of Arts and Design, Zmora 1, Jerusalem",
+   "b": {
+    "en": "Every department presents in turn – including Visual Communication and Screen-Based Arts (animation and video) – with lecturers, students and campus tours.",
+    "he": "כל המחלקות מציגות בזו אחר זו – כולל תקשורת חזותית ואמנויות המסך (אנימציה ווידאו) – עם מרצים, סטודנטים וסיורים בקמפוס."
+   },
+   "info": [
+    {
+     "en": "Registration at openday.bezalel.ac.il; registrants get a discount on the day",
+     "he": "הרשמה ב־openday.bezalel.ac.il; לנרשמים הנחה ביום הפתוח"
+    },
+    {
+     "en": "Also covers admissions, scholarships and housing",
+     "he": "כולל גם קבלה, מלגות ומגורים"
+    }
+   ],
+   "url": "https://www.bezalel.ac.il/en/events/667032",
+   "urlName": "bezalel.ac.il"
+  },
+  {
+   "id": "ev-wildwood-jerusalem-cinematheque",
+   "e": "🦅",
+   "d": "2026-12-22",
+   "time": "20:30",
+   "cat": {
+    "en": "Screening · Stop-motion",
+    "he": "הקרנה · סטופ־מושן"
+   },
+   "title": {
+    "en": "Wildwood (Laika) on the big screen",
+    "he": "״יער פרא״ (לייקה) על המסך הגדול"
+   },
+   "venue": {
+    "en": "Jerusalem Cinematheque, Cinematheque 3",
+    "he": "סינמטק ירושלים, סינמטק 3"
+   },
+   "city": {
+    "en": "Jerusalem",
+    "he": "ירושלים"
+   },
+   "q": "Jerusalem Cinematheque, Jerusalem",
+   "b": {
+    "en": "Travis Knight’s 139-minute stop-motion epic, a 16-year Laika project – and this week on four Oscar shortlists.",
+    "he": "האפוס בסטופ־מושן של טרוויס נייט, 139 דקות ו־16 שנות עבודה בלייקה – והשבוע ברשימות המקדימות של ארבע קטגוריות באוסקר."
+   },
+   "info": [
+    {
+     "en": "English with Hebrew subtitles",
+     "he": "באנגלית עם כתוביות בעברית"
+    },
+    {
+     "en": "Price not published on the event page",
+     "he": "המחיר לא פורסם בעמוד האירוע"
+    }
+   ],
+   "url": "https://jer-cin.org.il/he/event/100562",
+   "urlName": "jer-cin.org.il"
+  },
+  {
+   "id": "ev-hasade-open-evening",
+   "e": "🌱",
+   "d": "2026-12-24",
+   "time": "18:00",
+   "cat": {
+    "en": "Meetup · Artist careers",
+    "he": "מפגש · קריירה לאמנים"
+   },
+   "title": {
+    "en": "‘The Field’ artist programme: open evening",
+    "he": "תוכנית ״השדה״ לאמנים ואמניות: ערב פתוח"
+   },
+   "venue": {
+    "en": "2Bhub",
+    "he": "2Bhub"
+   },
+   "city": {
+    "en": "Tel Aviv",
+    "he": "תל אביב"
+   },
+   "addr": "Shoken 32",
+   "q": "2Bhub, Shoken St 32, Tel Aviv",
+   "b": {
+    "en": "Omri Danino and Reut Barnea and programme graduates on grants, residencies, galleries and building a portfolio – a practical evening for working artists.",
+    "he": "עומרי דנינו ורעות ברנע ובוגרות התוכנית על מענקים, רזידנסים, גלריות ובניית תיק עבודות – ערב מעשי לאמנים פעילים."
+   },
+   "info": [
+    {
+     "en": "Free, no registration needed",
+     "he": "כניסה חופשית, בלי הרשמה מראש"
+    },
+    {
+     "en": "Applications for the next 12-session cohort are open",
+     "he": "ההרשמה למחזור הבא (12 מפגשים) פתוחה"
+    }
+   ],
+   "url": "https://www.prtfl.co.il/archives/280076",
+   "urlName": "prtfl.co.il"
+  },
+  {
+   "id": "ev-dmh-circle-behind-scenes",
+   "e": "♻️",
+   "d": "2026-12-25",
+   "cat": {
+    "en": "Talk · Circular design",
+    "he": "הרצאה · עיצוב מעגלי"
+   },
+   "title": {
+    "en": "When Things Fall Apart: behind the scenes of ‘The Circle’",
+    "he": "כשהדברים מתפרקים: מאחורי הקלעים של ״המעגל״"
+   },
+   "venue": {
+    "en": "Design Museum Holon",
+    "he": "מוזיאון העיצוב חולון"
+   },
+   "city": {
+    "en": "Holon",
+    "he": "חולון"
+   },
+   "addr": "Golda Meir 6",
+   "q": "Design Museum Holon, Golda Meir 6, Holon",
+   "b": {
+    "en": "Curators Lior Harmoni and Talia Yanover on building a ‘growing’ exhibition from unconventional materials, and on designing how things come apart.",
+    "he": "האוצרים ליאור הרמוני וטליה ינובר על בניית תערוכה ״צומחת״ מחומרים לא שגרתיים, ועל עיצוב של האופן שבו דברים מתפרקים."
+   },
+   "info": [
+    {
+     "en": "₪89 (₪75 Holon residents and seniors), includes entry to ‘The Circle’",
+     "he": "‏89 ₪ (75 ₪ לתושבי חולון ולגמלאים), כולל כניסה ל״המעגל״"
+    },
+    {
+     "en": "One hour; time not published on the event page – the museum is open 10:00–14:00 on Fridays",
+     "he": "שעה אחת; השעה לא פורסמה בעמוד האירוע – בימי שישי המוזיאון פתוח 10:00–14:00"
+    }
+   ],
+   "url": "https://www.dmh.org.il/exhibitions/%d7%9b%d7%a9%d7%94%d7%93%d7%91%d7%a8%d7%99%d7%9d-%d7%9e%d7%aa%d7%a4%d7%a8%d7%a7%d7%99%d7%9d-%d7%9e%d7%90%d7%97%d7%95%d7%a8%d7%99-%d7%94%d7%a7%d7%9c%d7%a2%d7%99%d7%9d-%d7%a9%d7%9c-%d7%b4%d7%94%d7%9e/",
+   "urlName": "dmh.org.il"
+  },
+  {
+   "id": "ev-noma-bar-look-again",
+   "e": "👁️",
+   "ongoing": true,
+   "until": "2027-02-13",
+   "cat": {
+    "en": "Exhibition · Illustration",
+    "he": "תערוכה · איור"
+   },
+   "title": {
+    "en": "Noma Bar: Look Again",
+    "he": "נומה בר: מבט שני"
+   },
+   "venue": {
+    "en": "Tel Aviv Museum of Art",
+    "he": "מוזיאון תל אביב לאמנות"
+   },
+   "city": {
+    "en": "Tel Aviv",
+    "he": "תל אביב"
+   },
+   "addr": "27 Shaul HaMelech Blvd",
+   "q": "Tel Aviv Museum of Art, Shaul HaMelech Blvd 27, Tel Aviv",
+   "b": {
+    "en": "The Afula-born, London-based illustrator’s figure-ground wit in print, animation, sculpture and installation, plus sketchbooks and childhood drawings.",
+    "he": "השנינות של המאייר יליד עפולה שחי בלונדון, בין דמות לרקע – בהדפס, אנימציה, פיסול ומיצב, וגם מחברות סקיצות וציורי ילדות."
+   },
+   "info": [
+    {
+     "en": "Curator: Yuval Saar",
+     "he": "אוצר: יובל סער"
+    },
+    {
+     "en": "The museum calendar lists an encounter at the show on Dec 22",
+     "he": "בלוח האירועים של המוזיאון מופיע מפגש בתערוכה ב־22 בדצמבר"
+    }
+   ],
+   "url": "https://tamuseum.org.il/en/exhibition/noma-bar-look-again/",
+   "urlName": "tamuseum.org.il"
+  },
+  {
+   "id": "ev-local-testimony-2026",
+   "e": "📷",
+   "ongoing": true,
+   "until": "2027-02-06",
+   "cat": {
+    "en": "Exhibition · Photojournalism",
+    "he": "תערוכה · צילום עיתונות"
+   },
+   "title": {
+    "en": "Local Testimony 2026",
+    "he": "עדות מקומית 2026"
+   },
+   "venue": {
+    "en": "MUZA – Eretz Israel Museum, Rothschild Center",
+    "he": "מוז״א – מוזיאון ארץ ישראל, מרכז רוטשילד"
+   },
+   "city": {
+    "en": "Tel Aviv",
+    "he": "תל אביב"
+   },
+   "q": "Eretz Israel Museum, Tel Aviv",
+   "b": {
+    "en": "The 23rd annual show of Israeli photojournalism and documentary photography, across seven categories picked by an independent jury.",
+    "he": "התערוכה השנתית ה־23 של צילום עיתונות ותיעודי בישראל, בשבע קטגוריות שבחר חבר שופטים עצמאי."
+   },
+   "info": [
+    {
+     "en": "Curator: Ilia Yefimovich",
+     "he": "אוצר: איליה יפימוביץ׳"
+    },
+    {
+     "en": "Mon/Wed/Sat 10:00–16:00, Tue/Thu 10:00–21:00, Fri 10:00–14:00; closed Sunday",
+     "he": "ב׳/ד׳/שבת 10:00–16:00, ג׳/ה׳ 10:00–21:00, ו׳ 10:00–14:00; סגור בראשון"
+    }
+   ],
+   "url": "https://www.eretzmuseum.org.il/en/exhibitions/local-testimony-2026/",
+   "urlName": "eretzmuseum.org.il"
+  },
+  {
+   "id": "ev-albi-tzarfati-gate",
+   "e": "🕯️",
+   "ongoing": true,
+   "until": "2027-01-30",
+   "cat": {
+    "en": "Installation · Light",
+    "he": "מיצב · אור"
+   },
+   "title": {
+    "en": "Albi Tzarfati: ‘Gate’ in ‘Circles of Light’",
+    "he": "אלבי צרפתי: ״שער״ בתערוכה ״מעגלי אור״"
+   },
+   "venue": {
+    "en": "Museum for Islamic Art",
+    "he": "המוזיאון לאמנות האסלאם"
+   },
+   "city": {
+    "en": "Jerusalem",
+    "he": "ירושלים"
+   },
+   "q": "Museum for Islamic Art, Jerusalem",
+   "b": {
+    "en": "27 breathing light tables in concentric rings, inspired by the Golan’s Rujm el-Hiri stone circles, with whale song in the background.",
+    "he": "27 שולחנות אור ״נושמים״ במעגלים קונצנטריים, בהשראת מעגלי האבנים של רוג׳ום אל־הירי בגולן, עם שירת לווייתנים ברקע."
+   },
+   "info": [
+    {
+     "en": "Hours and prices: see the museum’s site (not in the article)",
+     "he": "שעות ומחירים: באתר המוזיאון (לא מופיעים בכתבה)"
+    }
+   ],
+   "url": "https://www.prtfl.co.il/archives/279335",
+   "urlName": "prtfl.co.il"
+  },
+  {
+   "id": "ev-bezalel-hanukkiot-120",
+   "e": "🕎",
+   "ongoing": true,
+   "until": "2026-12-23",
+   "cat": {
+    "en": "Exhibition · Industrial design",
+    "he": "תערוכה · עיצוב תעשייתי"
+   },
+   "title": {
+    "en": "Hanukkiot: 120 Years of Bezalel",
+    "he": "חנוכיות: 120 שנה לבצלאל"
+   },
+   "venue": {
+    "en": "Clore Arts & Design Gallery, Bezalel",
+    "he": "גלריית קלור לאמנות ועיצוב, בצלאל"
+   },
+   "city": {
+    "en": "Jerusalem",
+    "he": "ירושלים"
+   },
+   "addr": "1 Zmora St",
+   "q": "Bezalel Academy of Arts and Design, Zmora 1, Jerusalem",
+   "b": {
+    "en": "Historic hanukkiot and dreidels from Bezalel’s collection next to entries from the 2019–2026 Hanukkiah and Sevivon design competitions – last days.",
+    "he": "חנוכיות וסביבונים היסטוריים מאוסף בצלאל לצד הגשות לתחרויות עיצוב החנוכייה והסביבון 2019–2026 – ימים אחרונים."
+   },
+   "info": [
+    {
+     "en": "Sun–Thu 10:00–19:00",
+     "he": "א׳–ה׳ 10:00–19:00"
+    },
+    {
+     "en": "Organised by the Industrial Design department; admission not listed",
+     "he": "בהפקת המחלקה לעיצוב תעשייתי; מחיר כניסה לא צוין"
+    }
+   ],
+   "url": "https://www.bezalel.ac.il/en/events/667040",
+   "urlName": "bezalel.ac.il"
+  },
+  {
+   "id": "ev-phoenix-hove",
+   "e": "🖼️",
+   "ongoing": true,
+   "until": "2027-01-02",
+   "cat": {
+    "en": "Exhibition · Israeli art",
+    "he": "תערוכה · אמנות ישראלית"
+   },
+   "title": {
+    "en": "‘Hove: New Art’ at the Phoenix campus museum",
+    "he": "״הווה: אמנות חדשה״ במוזיאון קמפוס הפניקס"
+   },
+   "venue": {
+    "en": "Phoenix Museum Campus",
+    "he": "מוזיאון קמפוס הפניקס"
+   },
+   "city": {
+    "en": "Rishon LeZion",
+    "he": "ראשון לציון"
+   },
+   "addr": "HaHadashanut 2",
+   "q": "Phoenix campus, HaHadashanut 2, Rishon LeZion",
+   "b": {
+    "en": "A sale show of mid-career and emerging Israeli artists – nearly half already sold – inside a 16-floor display of the Phoenix collection.",
+    "he": "תערוכת מכירה של אמנים ישראלים באמצע הקריירה ובתחילתה – כמעט חצי כבר נמכר – בתוך תצוגה של אוסף הפניקס על פני 16 קומות."
+   },
+   "info": [
+    {
+     "en": "Guided tours only; the public booking system is still being prepared, so check before going",
+     "he": "בסיורים מודרכים בלבד; מערכת ההרשמה לקהל עדיין בהכנה, כדאי לבדוק לפני שמגיעים"
+    }
+   ],
+   "url": "https://www.prtfl.co.il/archives/279701",
+   "urlName": "prtfl.co.il"
+  }
+ ]
+}
